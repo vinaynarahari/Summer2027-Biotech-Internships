@@ -5,7 +5,7 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 [← Back to Summer 2027 list](./README.md)
 
 <!-- TABLE_START -->
-### 281 most recently closed roles · updated Nov 29, 2026 07:31 UTC
+### 284 most recently closed roles · updated Nov 29, 2026 16:59 UTC
 
 <table>
 <thead>
@@ -103,7 +103,7 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 <tr><td>↳</td><td>US Medical Affairs, Process &amp; Operations Intern</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>26d</td></tr>
 <tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program - 3DT Operations - Co-op</td><td>West Point, PA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>26d</td></tr>
 <tr><td>↳</td><td>2027 Future Talent Program - Bioprocess Clinical Manufacturing &amp; Technology Co-Op</td><td>West Point, PA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>26d</td></tr>
-<tr><td><strong>Lila Sciences</strong> 🔥</td><td>Co-Op, Targeted Non-Viral Delivery</td><td>Alewife, Cambridge, MA<br>One Charles Park, Cambridge, MA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>26d</td></tr>
+<tr><td><strong>Lila Sciences</strong> 🔥</td><td>Co-Op, Targeted Non-Viral Delivery</td><td>Alewife, Cambridge, MA<br>One Charles Park, Cambridge, MA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>27d</td></tr>
 <tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program – Digital Transformation Conversion – Intern</td><td>Lower Gwynedd Township (Spring House), PA</td><td>Summer 2027</td><td>🔒</td><td>28d</td></tr>
 <tr><td><strong>Amgen</strong> 🔥</td><td>Undergrad Intern – Global Program Management (Summer 2027)</td><td>United States - Remote</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
 <tr><td><strong>AstraZeneca</strong> 🔥</td><td>Manufacturing Solutions &amp; Innovation Intern</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
@@ -168,6 +168,7 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 <tr><td><strong>Abbott</strong> 🔥</td><td>Corporate Internship - Global Marketing and External Affairs - Summer 2027</td><td>Abbott Park, IL</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
 <tr><td><strong>Stryker</strong></td><td>Summer 2027 Internship - Quality Engineering - California</td><td>San Jose, CA<br>Irvine, CA</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
 <tr><td>↳</td><td>Summer 2027 Internship - Digital Marketing - New Jersey</td><td>Mahwah, NJ</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
+<tr><td><strong>Sanofi</strong> 🔥</td><td>2027 Summer Intern Commercial Graduate Program Associate, Specialty Care, Cambridge, MA</td><td>Cambridge, MA</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
 <tr><td><strong>Beam Therapeutics</strong></td><td>Technical Operations Co-op</td><td>Durham, NC</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>2mo</td></tr>
 <tr><td><strong>Sanofi</strong> 🔥</td><td>2027 Spring Co-op Quantitative Pharmacology, Morristown, NJ</td><td>Morristown, NJ</td><td>Spring 2027</td><td>🔒</td><td>2mo</td></tr>
 <tr><td><strong>Stryker</strong></td><td>Summer 2027 Internship - Advanced Support Tools - Indiana</td><td>Fort Wayne, IN</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
@@ -176,6 +177,8 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 <tr><td>↳</td><td>Summer 2027 Internship - Supply Chain - Florida</td><td>Weston, FL</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
 <tr><td>↳</td><td>Summer 2027 Internship - Upper Extremities Sales - Pittsburgh, PA</td><td>Export, PA</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
 <tr><td><strong>Abbott</strong> 🔥</td><td>2027 Operations Cancer Diagnostics Intern 🛂</td><td>United States &gt; Madison : 1 Exact Lane</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
+<tr><td><strong>Sanofi</strong> 🔥</td><td>2027 Summer Intern Commercial Graduate Program Associate, General Medicines, Morristown, NJ</td><td>Morristown, NJ</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
+<tr><td>↳</td><td>2027 Summer Intern Commercial Graduate Program Associate, Vaccines, Morristown, NJ</td><td>Morristown, NJ</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
 <tr><td><strong>Labcorp</strong></td><td>Intern - Lab</td><td>Tulsa, OK</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
 <tr><td>↳</td><td>Intern - Lab</td><td>South Bend, IN</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
 <tr><td>↳</td><td>Intern - Lab</td><td>Tulsa, OK</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>

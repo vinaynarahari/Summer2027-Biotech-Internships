@@ -2,7 +2,7 @@
 
 [← All internships](../../README.md) · [All filters](../../filters/README.md) · 🔎 [Search & combine filters on the website](https://vinaynarahari.github.io/Summer2027-Biotech-Internships/)
 
-**6** open roles · updated Nov 30, 2026 00:21 UTC
+**6** open roles · updated Nov 30, 2026 11:40 UTC
 
 <table>
 <thead>
@@ -14,6 +14,6 @@
 <tr><td>↳</td><td>IT Security Intern</td><td>Coralville, IA</td><td>Summer 2027</td><td><div align="center"><a href="https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Coralville-Iowa-United-States/IT-Security-Intern_R1316663"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2mo</td></tr>
 <tr><td>↳</td><td>IT Governance, Risk &amp; Compliance Intern</td><td>Coralville, IA</td><td>Summer 2027</td><td><div align="center"><a href="https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Coralville-Iowa-United-States/IT-Governance--Risk---Compliance-Intern_R1316774"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2mo</td></tr>
 <tr><td>↳</td><td>Scientific Applications Support Intern</td><td>Coralville, IA</td><td>Summer 2027</td><td><div align="center"><a href="https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Coralville-Iowa-United-States/Scientific-Applications-Support-Intern_R1316666"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2mo</td></tr>
-<tr><td>↳</td><td>VAVE (Value Analysis/Value Engineering) Program Intern</td><td>Coralville, IA</td><td>Summer 2027</td><td><div align="center"><a href="https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Coralville-Iowa-United-States/VAVE--Value-Analysis-Value-Engineering--Program-Intern_R1317058"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2mo</td></tr>
+<tr><td>↳</td><td>VAVE (Value Analysis/Value Engineering) Program Intern</td><td>Coralville, IA</td><td>Summer 2027</td><td><div align="center"><a href="https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Coralville-Iowa-United-States/VAVE--Value-Analysis-Value-Engineering--Program-Intern_R1317058"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>3mo</td></tr>
 </tbody>
 </table>

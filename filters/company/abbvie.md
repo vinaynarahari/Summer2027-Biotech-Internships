@@ -2,14 +2,16 @@
 
 [← All internships](../../README.md) · [All filters](../../filters/README.md) · 🔎 [Search & combine filters on the website](https://vinaynarahari.github.io/Summer2027-Biotech-Internships/)
 
-**19** open roles · updated Dec 01, 2026 02:10 UTC
+**21** open roles · updated Dec 01, 2026 19:22 UTC
 
 <table>
 <thead>
 <tr><th>Company</th><th>Role</th><th>Location</th><th>Term</th><th>Application</th><th>Age</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>AbbVie</strong> 🔥</td><td>2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern</td><td>South San Francisco, CA</td><td>Summer 2027</td><td><div align="center"><a href="https://careers.abbvie.com/en/job/2027-bio-cmc-chemistry-manufacturing-and-control-drug-substance-intern-in-south-san-francisco-ca-jid-36439"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>0d</td></tr>
+<tr><td><strong>AbbVie</strong> 🔥</td><td>2027 AIMS BioARD Intern</td><td>North Chicago, IL</td><td>Summer 2027</td><td><div align="center"><a href="https://careers.abbvie.com/en/job/2027-aims-bioard-intern-in-north-chicago-il-jid-36470"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>0d</td></tr>
+<tr><td>↳</td><td>2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern</td><td>South San Francisco, CA</td><td>Summer 2027</td><td><div align="center"><a href="https://careers.abbvie.com/en/job/2027-bio-cmc-chemistry-manufacturing-and-control-drug-substance-intern-in-south-san-francisco-ca-jid-36439"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>0d</td></tr>
+<tr><td>↳</td><td>2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern</td><td>North Chicago, IL</td><td>Summer 2027</td><td><div align="center"><a href="https://careers.abbvie.com/en/job/2027-biocmc-chemistry-manufacturing-and-control-developability-intern-in-north-chicago-il-jid-36462"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>0d</td></tr>
 <tr><td>↳</td><td>2027 Tissue Materials Science Intern</td><td>Irvine, CA</td><td>Summer 2027</td><td><div align="center"><a href="https://careers.abbvie.com/en/job/2027-tissue-materials-science-intern-in-irvine-ca-jid-36433"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>0d</td></tr>
 <tr><td>↳</td><td>2027 Clinical Pharmacology Intern (PhD) 🎓</td><td>North Chicago, IL</td><td>Summer 2027</td><td><div align="center"><a href="https://careers.abbvie.com/en/job/2027-clinical-pharmacology-intern-phd-in-north-chicago-il-jid-36162"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>10d</td></tr>
 <tr><td>↳</td><td>2027 Pharmacometrics Intern (PhD) 🎓</td><td>North Chicago, IL</td><td>Summer 2027</td><td><div align="center"><a href="https://careers.abbvie.com/en/job/2027-pharmacometrics-intern-phd-in-north-chicago-il-jid-36159"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>10d</td></tr>

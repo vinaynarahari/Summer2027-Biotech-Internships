@@ -5,35 +5,41 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 [← Back to Summer 2027 list](./README.md)
 
 <!-- TABLE_START -->
-### 284 most recently closed roles · updated Nov 30, 2026 11:40 UTC
+### 311 most recently closed roles · updated Dec 01, 2026 02:10 UTC
 
 <table>
 <thead>
 <tr><th>Company</th><th>Role</th><th>Location</th><th>Term</th><th>Application</th><th>Age</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Labcorp</strong></td><td>Intern - Bioinformatics 🛂</td><td>Baltimore, MD</td><td>Summer 2027</td><td>🔒</td><td>7d</td></tr>
-<tr><td>↳</td><td>Intern - Research and Development - Molecular 🛂</td><td>Westborough, MA</td><td>Summer 2027</td><td>🔒</td><td>7d</td></tr>
-<tr><td>↳</td><td>Intern — User Experience Design 🛂</td><td>10 Moore Drive, NC<br>Remote_United States</td><td>Summer 2027</td><td>🔒</td><td>7d</td></tr>
-<tr><td><strong>Sanofi</strong> 🔥</td><td>2027 Summer Intern CI Inspection Swiftwater PA</td><td>Swiftwater, PA</td><td>Summer 2027</td><td>🔒</td><td>7d</td></tr>
-<tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program - Payer &amp; Health Systems Oncology - Intern</td><td>North Wales (Upper Gwynedd), PA</td><td>Summer 2027</td><td>🔒</td><td>10d</td></tr>
-<tr><td><strong>Stryker</strong></td><td>Summer 2027 Internship - Sales Operations Intern - San Jose, CA</td><td>San Jose, CA</td><td>Summer 2027</td><td>🔒</td><td>10d</td></tr>
-<tr><td><strong>Bristol Myers Squibb</strong> 🔥</td><td>Summer 2027 Intern, Nucleic Acid &amp; Delivery Research</td><td>Cambridge Crossing, MA</td><td>Summer 2027</td><td>🔒</td><td>11d</td></tr>
-<tr><td><strong>Roche</strong> 🔥</td><td>2027 Summer Intern - Software Applications and Pipelines (R&amp;D Internal Solutions, Computational Science and Informatics)</td><td>Santa Clara</td><td>Summer 2027</td><td>🔒</td><td>11d</td></tr>
-<tr><td><strong>Sanofi</strong> 🔥</td><td>2027 Summer Intern Biostatistics Bayesian borrowing Cambridge MA</td><td>Cambridge, MA</td><td>Summer 2027</td><td>🔒</td><td>11d</td></tr>
-<tr><td>↳</td><td>2027 Summer Intern Process Engineering Swiftwater PA</td><td>Swiftwater, PA</td><td>Summer 2027</td><td>🔒</td><td>11d</td></tr>
-<tr><td><strong>Bristol Myers Squibb</strong> 🔥</td><td>Data Science Intern (MS/PhD)-Summer 2027 🛂 🎓</td><td>Remote</td><td>Summer 2027</td><td>🔒</td><td>12d</td></tr>
-<tr><td>↳</td><td>Data Science Intern (Undergrad)-Summer 2027 🛂</td><td>Remote</td><td>Summer 2027</td><td>🔒</td><td>12d</td></tr>
-<tr><td>↳</td><td>Spring 2027 Early Clinical Development Clinical Science Co-op</td><td>Princeton, NJ<br>Brisbane, CA<br>Cambridge Crossing, MA</td><td>Spring 2027</td><td>🔒</td><td>12d</td></tr>
-<tr><td><strong>Johnson &amp; Johnson</strong> 🔥</td><td>Technology 2027 Spring Co-Op</td><td><details><summary><strong>10 locations</strong></summary>New Brunswick, NJ<br>Spring House, PA<br>Titusville, NJ<br>Shepherdsville, KY<br>Irvine, CA<br>Horsham, PA<br>West Chester, PA<br>Fort Washington, PA<br>Santa Clara, CA<br>Raritan, NJ</details></td><td>Spring 2027</td><td>🔒</td><td>12d</td></tr>
-<tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program - Finance MBA - Intern (Hybrid) 🎓</td><td>Rahway, NJ<br>Upper Gwynedd, PA</td><td>Summer 2027</td><td>🔒</td><td>12d</td></tr>
-<tr><td><strong>AstraZeneca</strong> 🔥</td><td>Oncology Regulatory Affairs Intern</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>13d</td></tr>
-<tr><td><strong>Johnson &amp; Johnson</strong> 🔥</td><td>Emerging Technologies CoOp</td><td>Spring House, PA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>13d</td></tr>
-<tr><td><strong>Sanofi</strong> 🔥</td><td>2027 Summer Co-Op Bioanalytics Characterization, Framingham, MA</td><td>Framingham, MA</td><td>Summer 2027</td><td>🔒</td><td>13d</td></tr>
-<tr><td>↳</td><td>2027 Summer Co-op Manufacturing Science, Analytics, and Technology, Framingham, MA</td><td>Framingham, MA</td><td>Summer 2027</td><td>🔒</td><td>13d</td></tr>
-<tr><td>↳</td><td>2027 Summer Intern GMU CMC Drug Product Waltham MA</td><td>Waltham, MA</td><td>Summer 2027</td><td>🔒</td><td>13d</td></tr>
-<tr><td>↳</td><td>2027 Summer Intern Patient-Driven Medicines Development, Morristown, NJ</td><td>Morristown, NJ</td><td>Summer 2027</td><td>🔒</td><td>13d</td></tr>
-<tr><td><strong>Takeda</strong> 🔥</td><td>Global OBU Finance Co-Op</td><td>Boston, MA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>13d</td></tr>
+<tr><td><strong>Stryker</strong></td><td>Intern, Mechanical Engineering</td><td>Portage, MI</td><td>Summer 2027</td><td>🔒</td><td>6d</td></tr>
+<tr><td><strong>Labcorp</strong></td><td>Intern - Bioinformatics 🛂</td><td>Baltimore, MD</td><td>Summer 2027</td><td>🔒</td><td>8d</td></tr>
+<tr><td>↳</td><td>Intern - Research and Development - Molecular 🛂</td><td>Westborough, MA</td><td>Summer 2027</td><td>🔒</td><td>8d</td></tr>
+<tr><td>↳</td><td>Intern — User Experience Design 🛂</td><td>10 Moore Drive, NC<br>Remote_United States</td><td>Summer 2027</td><td>🔒</td><td>8d</td></tr>
+<tr><td><strong>Sanofi</strong> 🔥</td><td>2027 Summer Co-op Global Medical Affairs Alliance Immunology, Cambridge, MA</td><td>Cambridge, MA<br>Morristown, NJ</td><td>Summer 2027</td><td>🔒</td><td>8d</td></tr>
+<tr><td>↳</td><td>2027 Summer Intern CI Inspection Swiftwater PA</td><td>Swiftwater, PA</td><td>Summer 2027</td><td>🔒</td><td>8d</td></tr>
+<tr><td><strong>Bristol Myers Squibb</strong> 🔥</td><td>Oncology Discovery BioSciences Intern</td><td>Cambridge Crossing, MA</td><td>Summer 2027</td><td>🔒</td><td>11d</td></tr>
+<tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program - Payer &amp; Health Systems Oncology - Intern</td><td>North Wales (Upper Gwynedd), PA</td><td>Summer 2027</td><td>🔒</td><td>11d</td></tr>
+<tr><td><strong>Stryker</strong></td><td>Summer 2027 Internship - Sales Operations Intern - San Jose, CA</td><td>San Jose, CA</td><td>Summer 2027</td><td>🔒</td><td>11d</td></tr>
+<tr><td><strong>Bristol Myers Squibb</strong> 🔥</td><td>Summer 2027 Intern, Cell Therapy Research (Discovery &amp; Engineering)</td><td>Seattle, WA</td><td>Summer 2027</td><td>🔒</td><td>12d</td></tr>
+<tr><td>↳</td><td>Summer 2027 Intern, Engineered Cell Therapy Discovery</td><td>Seattle, WA</td><td>Summer 2027</td><td>🔒</td><td>12d</td></tr>
+<tr><td>↳</td><td>Summer 2027 Intern, Nucleic Acid &amp; Delivery Research</td><td>Cambridge Crossing, MA</td><td>Summer 2027</td><td>🔒</td><td>12d</td></tr>
+<tr><td><strong>Roche</strong> 🔥</td><td>2027 Summer Intern - Software Applications and Pipelines (R&amp;D Internal Solutions, Computational Science and Informatics)</td><td>Santa Clara</td><td>Summer 2027</td><td>🔒</td><td>12d</td></tr>
+<tr><td><strong>Sanofi</strong> 🔥</td><td>2027 Summer Intern Biostatistics Bayesian borrowing Cambridge MA</td><td>Cambridge, MA</td><td>Summer 2027</td><td>🔒</td><td>12d</td></tr>
+<tr><td>↳</td><td>2027 Summer Intern Process Engineering Swiftwater PA</td><td>Swiftwater, PA</td><td>Summer 2027</td><td>🔒</td><td>12d</td></tr>
+<tr><td><strong>Bristol Myers Squibb</strong> 🔥</td><td>Data Science Intern (MS/PhD)-Summer 2027 🛂 🎓</td><td>Remote</td><td>Summer 2027</td><td>🔒</td><td>13d</td></tr>
+<tr><td>↳</td><td>Data Science Intern (Undergrad)-Summer 2027 🛂</td><td>Remote</td><td>Summer 2027</td><td>🔒</td><td>13d</td></tr>
+<tr><td>↳</td><td>Spring 2027 Early Clinical Development Clinical Science Co-op</td><td>Princeton, NJ<br>Brisbane, CA<br>Cambridge Crossing, MA</td><td>Spring 2027</td><td>🔒</td><td>13d</td></tr>
+<tr><td><strong>Johnson &amp; Johnson</strong> 🔥</td><td>Technology 2027 Spring Co-Op</td><td><details><summary><strong>10 locations</strong></summary>New Brunswick, NJ<br>Spring House, PA<br>Titusville, NJ<br>Shepherdsville, KY<br>Irvine, CA<br>Horsham, PA<br>West Chester, PA<br>Fort Washington, PA<br>Santa Clara, CA<br>Raritan, NJ</details></td><td>Spring 2027</td><td>🔒</td><td>13d</td></tr>
+<tr><td><strong>Labcorp</strong></td><td>Intern - Bioinformatics Scientist 🛂</td><td>Westborough, MA<br>Remote_United States</td><td>Summer 2027</td><td>🔒</td><td>13d</td></tr>
+<tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program - Finance MBA - Intern (Hybrid) 🎓</td><td>Rahway, NJ<br>Upper Gwynedd, PA</td><td>Summer 2027</td><td>🔒</td><td>13d</td></tr>
+<tr><td><strong>AstraZeneca</strong> 🔥</td><td>Oncology Regulatory Affairs Intern</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
+<tr><td><strong>Johnson &amp; Johnson</strong> 🔥</td><td>Emerging Technologies CoOp</td><td>Spring House, PA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>14d</td></tr>
+<tr><td><strong>Sanofi</strong> 🔥</td><td>2027 Summer Co-Op Bioanalytics Characterization, Framingham, MA</td><td>Framingham, MA</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
+<tr><td>↳</td><td>2027 Summer Co-op Manufacturing Science, Analytics, and Technology, Framingham, MA</td><td>Framingham, MA</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
+<tr><td>↳</td><td>2027 Summer Intern GMU CMC Drug Product Waltham MA</td><td>Waltham, MA</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
+<tr><td>↳</td><td>2027 Summer Intern Patient-Driven Medicines Development, Morristown, NJ</td><td>Morristown, NJ</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
+<tr><td><strong>Takeda</strong> 🔥</td><td>Global OBU Finance Co-Op</td><td>Boston, MA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>14d</td></tr>
 <tr><td><strong>Labcorp</strong></td><td>Intern – Employee Wellbeing &amp; Population Health 🛂</td><td>10 Moore Drive, NC<br>Remote_United States</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
 <tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program - Global Communications - Intern</td><td>Rahway, NJ</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
 <tr><td><strong>Roche</strong> 🔥</td><td>2027 Summer Intern - GCS ML Sequencing</td><td>Santa Clara</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
@@ -59,9 +65,19 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 <tr><td>↳</td><td>Summer Intern 2027, DMPK Bioanalysis 🛂</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>17d</td></tr>
 <tr><td>↳</td><td>Summer Intern 2027, Material Science 🛂</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>17d</td></tr>
 <tr><td>↳</td><td>Summer Intern 2027, OSD Process Data Analytics 🛂</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>17d</td></tr>
+<tr><td>↳</td><td>Summer Intern 2027, Pathobiology 🛂</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>17d</td></tr>
 <tr><td>↳</td><td>Summer Intern 2027, Process Chemistry 🛂</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>17d</td></tr>
+<tr><td><strong>AstraZeneca</strong> 🔥</td><td>Global Technical Operations (GTO) Summer Internships</td><td>Gaithersburg, MD<br>Frederick, MD</td><td>Summer 2027</td><td>🔒</td><td>18d</td></tr>
+<tr><td>↳</td><td>Summer 2027 Analytical Development &amp; Quality Control Intern</td><td>New Haven, CT</td><td>Summer 2027</td><td>🔒</td><td>18d</td></tr>
+<tr><td>↳</td><td>Summer 2027 Automation Technician Intern</td><td>Cambridge Kendall SQ, MA</td><td>Summer 2027</td><td>🔒</td><td>18d</td></tr>
+<tr><td>↳</td><td>Summer 2027 Biostatistics Intern PhD 🎓</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>18d</td></tr>
+<tr><td>↳</td><td>Summer 2027 Innovation and AI Transformation Intern</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>18d</td></tr>
+<tr><td>↳</td><td>Summer 2027 Pharmaceutical Development Summer Intern PhD 🎓</td><td>New Haven, CT</td><td>Summer 2027</td><td>🔒</td><td>18d</td></tr>
+<tr><td>↳</td><td>Summer 2027 Quantitative Intern PhD 🎓</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>18d</td></tr>
+<tr><td>↳</td><td>Summer 2027 Small Molecule Oncology Bioscience Intern</td><td>Cambridge Kendall SQ, MA</td><td>Summer 2027</td><td>🔒</td><td>18d</td></tr>
 <tr><td><strong>Labcorp</strong></td><td>Intern – Real Estate Services 🛂</td><td>USA - Remote - North Carolina<br>Remote_United States</td><td>Summer 2027</td><td>🔒</td><td>18d</td></tr>
 <tr><td><strong>AstraZeneca</strong> 🔥</td><td>Manufacturing Analyst Intern</td><td>Rockville, MD</td><td>Summer 2027</td><td>🔒</td><td>19d</td></tr>
+<tr><td><strong>Bristol Myers Squibb</strong> 🔥</td><td>Data &amp; Quantitative Sciences Intern-Summer 2027 🛂</td><td><details><summary><strong>7 locations</strong></summary>Princeton, NJ<br>Madison, NJ<br>Seattle, WA<br>Brisbane, CA<br>Cambridge Crossing, MA<br>San Diego, CA<br>Devens, MA</details></td><td>Summer 2027</td><td>🔒</td><td>19d</td></tr>
 <tr><td><strong>Genentech</strong> 🔥</td><td>2027 Summer Intern - Biostatistics and Analytical Data Sciences</td><td>South San Francisco</td><td>Summer 2027</td><td>🔒</td><td>19d</td></tr>
 <tr><td>↳</td><td>2027 Summer Intern - Digital, AI, and Clinical Outcome Assessments</td><td>South San Francisco</td><td>Summer 2027</td><td>🔒</td><td>19d</td></tr>
 <tr><td>↳</td><td>2027 Summer Intern - Product Development Data Sciences</td><td>Boston</td><td>Summer 2027</td><td>🔒</td><td>19d</td></tr>
@@ -80,6 +96,7 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 <tr><td><strong>Sanofi</strong> 🔥</td><td>2027 Summer Intern Clinical Statistical Modeling Cambridge MA</td><td>Cambridge, MA<br>Morristown, NJ</td><td>Summer 2027</td><td>🔒</td><td>20d</td></tr>
 <tr><td><strong>AstraZeneca</strong> 🔥</td><td>Early Oncology Clinical Development Intern, PharmD and PhD 🎓</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>21d</td></tr>
 <tr><td>↳</td><td>US Medical Affairs, Real-World Evidence Hematology Intern</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>21d</td></tr>
+<tr><td>↳</td><td>US Medical Affairs, Tumor Drivers &amp; Resistance Intern</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>21d</td></tr>
 <tr><td><strong>Genentech</strong> 🔥</td><td>2027 Summer Intern - In Vitro Safety &amp; Neurotoxicology</td><td>South San Francisco</td><td>Summer 2027</td><td>🔒</td><td>21d</td></tr>
 <tr><td><strong>Johnson &amp; Johnson</strong> 🔥</td><td>Environmental, Health &amp; Safety (EHS) Summer Intern</td><td>Cincinnati, OH</td><td>Summer 2027</td><td>🔒</td><td>21d</td></tr>
 <tr><td>↳</td><td>Innovation Excellence Co-op</td><td>Danvers, MA</td><td>Spring 2027</td><td>🔒</td><td>21d</td></tr>
@@ -98,12 +115,14 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 <tr><td><strong>Genentech</strong> 🔥</td><td>2027 Summer Intern - External Quality (PTQX)</td><td>South San Francisco</td><td>Summer 2027</td><td>🔒</td><td>26d</td></tr>
 <tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program - Global Medical Affairs - Intern</td><td>North Wales (Upper Gwynedd), PA</td><td>Summer 2027</td><td>🔒</td><td>26d</td></tr>
 <tr><td><strong>AstraZeneca</strong> 🔥</td><td>Epidemiology Intern</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>27d</td></tr>
+<tr><td>↳</td><td>US Medical Affairs, AI &amp; Knowledge Experience Intern</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>27d</td></tr>
 <tr><td>↳</td><td>US Medical Affairs, Breast Cancer Intern</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>27d</td></tr>
 <tr><td>↳</td><td>US Medical Affairs, Lung Cancer Evidence &amp; Strategy Intern</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>27d</td></tr>
 <tr><td>↳</td><td>US Medical Affairs, Process &amp; Operations Intern</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>27d</td></tr>
 <tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program - 3DT Operations - Co-op</td><td>West Point, PA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>27d</td></tr>
 <tr><td>↳</td><td>2027 Future Talent Program - Bioprocess Clinical Manufacturing &amp; Technology Co-Op</td><td>West Point, PA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>27d</td></tr>
-<tr><td><strong>Lila Sciences</strong> 🔥</td><td>Co-Op, Targeted Non-Viral Delivery</td><td>Alewife, Cambridge, MA<br>One Charles Park, Cambridge, MA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>27d</td></tr>
+<tr><td><strong>Bristol Myers Squibb</strong> 🔥</td><td>Clinical Flow Cytometry Intern</td><td>Princeton, NJ</td><td>Summer 2027</td><td>🔒</td><td>28d</td></tr>
+<tr><td><strong>Lila Sciences</strong> 🔥</td><td>Co-Op, Targeted Non-Viral Delivery</td><td>Alewife, Cambridge, MA<br>One Charles Park, Cambridge, MA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>28d</td></tr>
 <tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program – Digital Transformation Conversion – Intern</td><td>Lower Gwynedd Township (Spring House), PA</td><td>Summer 2027</td><td>🔒</td><td>29d</td></tr>
 <tr><td><strong>Amgen</strong> 🔥</td><td>Undergrad Intern – Global Program Management (Summer 2027)</td><td>United States - Remote</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
 <tr><td><strong>AstraZeneca</strong> 🔥</td><td>Manufacturing Solutions &amp; Innovation Intern</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
@@ -111,15 +130,18 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 <tr><td>↳</td><td>US Medical Affairs Oncology, Lung Franchise Intern</td><td>Gaithersburg, MD</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
 <tr><td><strong>Catalent</strong></td><td>2027 Intern - Human Resources</td><td>Madison, WI</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
 <tr><td><strong>Labcorp</strong></td><td>Intern - Lab</td><td>Holyoke, MA</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
-<tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program - Device Development &amp; Technology - Device Technical Operations - Co-op</td><td>Wilson, NC<br>West Point, PA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>1mo</td></tr>
+<tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program - Discovery Neuroscience - Co-op</td><td>West Point, PA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>1mo</td></tr>
+<tr><td>↳</td><td>2027 Future Talent Program - Device Development &amp; Technology - Device Technical Operations - Co-op</td><td>Wilson, NC<br>West Point, PA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>1mo</td></tr>
 <tr><td>↳</td><td>2027 Future Talent Program - Device Development &amp; Technology - Systems &amp; Human Factors Engineering - Co-op</td><td>Rahway, NJ</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>1mo</td></tr>
 <tr><td><strong>Vertex Pharmaceuticals</strong> 🔥</td><td>Spring 2027 Co-op, Scientific Writing and Disease Area Communications 🛂</td><td>Boston, MA</td><td>Spring 2027</td><td>🔒</td><td>1mo</td></tr>
 <tr><td><strong>AstraZeneca</strong> 🔥</td><td>2027 Summer Intern- Medical Writing Operations (PhD) 🎓</td><td>New Haven, CT</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
 <tr><td>↳</td><td>Preclinical Mathematical Modeling Internship</td><td>Cambridge Kendall SQ, MA</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
 <tr><td><strong>Labcorp</strong></td><td>Intern - Payroll Tax 🛂</td><td>Burlington, NC</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
+<tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program Neuroscience Discovery Co-op</td><td>West Point, PA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>1mo</td></tr>
 <tr><td><strong>Amgen</strong> 🔥</td><td>Grad Intern - Biostatistics (Summer 2027)</td><td>United States - Remote</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
 <tr><td><strong>Catalent</strong></td><td>2027 Intern - IT</td><td>Madison, WI</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
 <tr><td>↳</td><td>2027 Intern - QA, QMS</td><td>Madison, WI</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
+<tr><td><strong>Genentech</strong> 🔥</td><td>2027 Summer Intern - Finance Summer Associate</td><td>South San Francisco</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
 <tr><td><strong>Lila Sciences</strong> 🔥</td><td>Co-Op, Cell Based Sequencing</td><td>Cambridge, MA USA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>1mo</td></tr>
 <tr><td><strong>AstraZeneca</strong> 🔥</td><td>Medical Writing Intern</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
 <tr><td><strong>BD</strong></td><td>Global Technician - Intern</td><td>Columbus (East), USA NE</td><td>Summer 2027</td><td>🔒</td><td>1mo</td></tr>
@@ -161,7 +183,8 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 <tr><td><strong>Moderna</strong> 🔥</td><td>Co-Op, Biobanking 🛂</td><td>Norwood, MA<br>Clinical Development</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>1mo</td></tr>
 <tr><td>↳</td><td>Co-Op, Compliance and Data QC 🛂</td><td>Norwood, MA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>1mo</td></tr>
 <tr><td>↳</td><td>Co-Op, Immuno-Assays and CBA 🛂</td><td>Norwood, MA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>1mo</td></tr>
-<tr><td><strong>Beam Therapeutics</strong></td><td>Human Resources Co-op</td><td>Durham, NC</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>1mo</td></tr>
+<tr><td><strong>Beam Therapeutics</strong></td><td>Human Resources Co-op</td><td>Durham, NC</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>2mo</td></tr>
+<tr><td><strong>AstraZeneca</strong> 🔥</td><td>Undergraduate Summer Internships in Frederick, MD</td><td>Frederick, MD</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
 <tr><td><strong>Moderna</strong> 🔥</td><td>Co-Op, Bacteriology</td><td>Cambridge, MA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>2mo</td></tr>
 <tr><td>↳</td><td>Co-Op, Bioanalytics 🛂</td><td>Cambridge, MA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>2mo</td></tr>
 <tr><td>↳</td><td>Co-Op, Research Engineering and AI Integration 🛂</td><td>Cambridge, MA</td><td>Co-op / Off-Cycle</td><td>🔒</td><td>2mo</td></tr>
@@ -226,7 +249,8 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 <tr><td>↳</td><td>Summer 2027 Internship - Supply Chain - Michigan</td><td>Portage, MI</td><td>Summer 2027</td><td>🔒</td><td>2mo</td></tr>
 <tr><td><strong>Abbott</strong> 🔥</td><td>Abbott Nutrition Consumer Sales Internship Summer 2027</td><td><details><summary><strong>4 locations</strong></summary>Columbus, OH<br>Cincinnati, OH<br>Minneapolis, MN<br>Rogers, MN</details></td><td>Summer 2027</td><td>🔒</td><td>3mo</td></tr>
 <tr><td>↳</td><td>Abbott Nutrition Inside Sales Internship Health Care Professionals (HCP) Summer 2027</td><td>Columbus, OH</td><td>Summer 2027</td><td>🔒</td><td>3mo</td></tr>
-<tr><td><strong>Johnson &amp; Johnson</strong> 🔥</td><td>Data Science Co-Op, Summer 2027</td><td>Cincinnati, OH</td><td>Summer 2027</td><td>🔒</td><td>3mo</td></tr>
+<tr><td><strong>Johnson &amp; Johnson</strong> 🔥</td><td>2027 Summer Intern - MBA Finance Leadership Development Program 🛂 🎓</td><td><details><summary><strong>5 locations</strong></summary>New Brunswick, NJ<br>Horsham, PA<br>Raritan, NJ<br>Titusville, NJ<br>Spring House, PA</details></td><td>Summer 2027</td><td>🔒</td><td>3mo</td></tr>
+<tr><td>↳</td><td>Data Science Co-Op, Summer 2027</td><td>Cincinnati, OH</td><td>Summer 2027</td><td>🔒</td><td>3mo</td></tr>
 <tr><td>↳</td><td>Design and Development Co-Op, Summer 2027</td><td>Cincinnati, OH</td><td>Summer 2027</td><td>🔒</td><td>3mo</td></tr>
 <tr><td>↳</td><td>Electrical Engineering Co-Op, Summer 2027</td><td>Cincinnati, OH</td><td>Summer 2027</td><td>🔒</td><td>3mo</td></tr>
 <tr><td>↳</td><td>Software Engineering Co-Op. Summer 2027</td><td>Cincinnati, OH</td><td>Summer 2027</td><td>🔒</td><td>3mo</td></tr>
@@ -296,6 +320,9 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 <tr><td>↳</td><td>Summer 2027 Internship -Joint Replacement Sales - Houston, TX</td><td>Houston, TX</td><td>Summer 2027</td><td>🔒</td><td>3mo</td></tr>
 <tr><td>↳</td><td>Summer 2027 Internship – Finance – California</td><td>San Jose, CA<br>Fremont, CA</td><td>Summer 2027</td><td>🔒</td><td>3mo</td></tr>
 <tr><td>↳</td><td>Summer 2027 Internship- Upper Extremities Sales - Richmond, VA</td><td>Richmond, VA</td><td>Summer 2027</td><td>🔒</td><td>3mo</td></tr>
+<tr><td><strong>Johnson &amp; Johnson</strong> 🔥</td><td>Design and Development, Co-Op Spring 2027</td><td>Cincinnati, OH</td><td>Spring 2027</td><td>🔒</td><td>3mo</td></tr>
+<tr><td>↳</td><td>Electrical Engineering Co-Op, Spring 2027</td><td>Cincinnati, OH</td><td>Spring 2027</td><td>🔒</td><td>3mo</td></tr>
+<tr><td>↳</td><td>Software Engineering Co-Op, Spring 2027</td><td>Cincinnati, OH</td><td>Spring 2027</td><td>🔒</td><td>3mo</td></tr>
 </tbody>
 </table>
 <!-- TABLE_END -->

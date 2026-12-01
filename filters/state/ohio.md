@@ -2,7 +2,7 @@
 
 [← All internships](../../README.md) · [All filters](../../filters/README.md) · 🔎 [Search & combine filters on the website](https://vinaynarahari.github.io/Summer2027-Biotech-Internships/)
 
-**16** open roles · updated Nov 30, 2026 11:40 UTC
+**13** open roles · updated Dec 01, 2026 02:10 UTC
 
 <table>
 <thead>
@@ -22,8 +22,5 @@
 <tr><td>↳</td><td>Quality Co-op</td><td>Marietta, OH</td><td>Co-op / Off-Cycle</td><td><div align="center"><a href="https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Marietta-Ohio-USA/Quality-Co-op_R-01366629"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2mo</td></tr>
 <tr><td>↳</td><td>Supply Chain Co-op</td><td>Marietta, OH</td><td>Co-op / Off-Cycle</td><td><div align="center"><a href="https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Marietta-Ohio-USA/Supply-Chain-Co-op_R-01366630"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2mo</td></tr>
 <tr><td><strong>Abbott</strong> 🔥</td><td>Nutrition Brand Management Intern - Infant and Adult - Summer 2027</td><td>Columbus, OH</td><td>Summer 2027</td><td><div align="center"><a href="https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Ohio---Columbus/Nutrition-Brand-Management-Intern---Infant-and-Adult---Summer-2027_31160729"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2mo</td></tr>
-<tr><td><strong>Johnson &amp; Johnson</strong> 🔥</td><td>Design and Development, Co-Op Spring 2027</td><td>Cincinnati, OH</td><td>Spring 2027</td><td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Design-and-Development-Co-Op-Spring-2027_R-095696"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>3mo</td></tr>
-<tr><td>↳</td><td>Electrical Engineering Co-Op, Spring 2027</td><td>Cincinnati, OH</td><td>Spring 2027</td><td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Electrical-Engineer-Co-Op--Spring-2027_R-095700"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>3mo</td></tr>
-<tr><td>↳</td><td>Software Engineering Co-Op, Spring 2027</td><td>Cincinnati, OH</td><td>Spring 2027</td><td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Software-Engineering-Co-Op--Spring-2027_R-095741"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>3mo</td></tr>
 </tbody>
 </table>

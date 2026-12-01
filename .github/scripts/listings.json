@@ -1,5 +1,230 @@
 [
   {
+    "id": "1c8fee40-983d-4cf6-bd3c-25127a74177a",
+    "source": "bot",
+    "ats_key": "ax:careers.abbvie.com:36433",
+    "company_name": "AbbVie",
+    "company_url": "",
+    "title": "2027 Tissue Materials Science Intern",
+    "category": "Research & Lab Science",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "country": "United States",
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://careers.abbvie.com/en/job/2027-tissue-materials-science-intern-in-irvine-ca-jid-36433",
+    "active": true,
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "date_posted": 1796090912,
+    "date_updated": 1796090912,
+    "last_seen": 1796090912,
+    "misses": 0
+  },
+  {
+    "id": "6537b0fb-82b4-46a6-996a-f338962e87fc",
+    "source": "bot",
+    "ats_key": "ax:careers.abbvie.com:36439",
+    "company_name": "AbbVie",
+    "company_url": "",
+    "title": "2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern",
+    "category": "Engineering, Manufacturing & Quality",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "country": "United States",
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://careers.abbvie.com/en/job/2027-bio-cmc-chemistry-manufacturing-and-control-drug-substance-intern-in-south-san-francisco-ca-jid-36439",
+    "active": true,
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "date_posted": 1796090912,
+    "date_updated": 1796090912,
+    "last_seen": 1796090912,
+    "misses": 0
+  },
+  {
+    "id": "ef858ed1-55e4-472b-b7bd-9137e3441ee5",
+    "source": "bot",
+    "ats_key": "wd:vrtx:REQ-31422",
+    "company_name": "Vertex Pharmaceuticals",
+    "company_url": "",
+    "title": "Summer Intern 2027, Pathobiology, Preclinical Safety Assessment",
+    "category": "Research & Lab Science",
+    "locations": [
+      "Boston, MA"
+    ],
+    "country": "United States",
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-Intern-2027--Pathobiology--Preclinical-Safety-Assessment_REQ-31422-1",
+    "active": true,
+    "is_visible": true,
+    "sponsorship": "Does Not Offer Sponsorship",
+    "degrees": [],
+    "date_posted": 1795996800,
+    "date_updated": 1796090912,
+    "last_seen": 1796090912,
+    "misses": 0
+  },
+  {
+    "id": "ffe98b39-a86a-43a0-aa30-6d80bfa2b89f",
+    "source": "bot",
+    "ats_key": "wd:roche:202611-130266",
+    "company_name": "Roche",
+    "company_url": "",
+    "title": "2027 Summer Intern - Computational Science",
+    "category": "Computational Biology, Data & AI",
+    "locations": [
+      "Santa Clara"
+    ],
+    "country": "United States",
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266",
+    "active": true,
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "date_posted": 1795996800,
+    "date_updated": 1796090912,
+    "last_seen": 1796090912,
+    "misses": 0
+  },
+  {
+    "id": "c654e178-e919-44c1-9ebb-8ad00e0c20d2",
+    "source": "bot",
+    "ats_key": "wd:labcorp:2630706",
+    "company_name": "Labcorp",
+    "company_url": "",
+    "title": "Intern - Microbiology",
+    "category": "Research & Lab Science",
+    "locations": [
+      "Birmingham, AL"
+    ],
+    "country": "United States",
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Birmingham-AL/Intern---Microbiology_2630706",
+    "active": true,
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "date_posted": 1795996800,
+    "date_updated": 1796090912,
+    "last_seen": 1796090912,
+    "misses": 0
+  },
+  {
+    "id": "7ed5c165-a3fc-4421-9687-c014ebe7f77e",
+    "source": "bot",
+    "ats_key": "wd:labcorp:2640538",
+    "company_name": "Labcorp",
+    "company_url": "",
+    "title": "Intern - Mergers & Acquisitions Integration",
+    "category": "Business, Commercial & Operations",
+    "locations": [
+      "Durham, NC"
+    ],
+    "country": "United States",
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Durham-NC/Intern---Mergers---Acquisitions-Integration_2640538",
+    "active": true,
+    "is_visible": true,
+    "sponsorship": "Does Not Offer Sponsorship",
+    "degrees": [],
+    "date_posted": 1795996800,
+    "date_updated": 1796090912,
+    "last_seen": 1796090912,
+    "misses": 0
+  },
+  {
+    "id": "dece9e3f-2aa6-4728-a5dd-f76bb18493c4",
+    "source": "bot",
+    "ats_key": "wd:labcorp:2642271",
+    "company_name": "Labcorp",
+    "company_url": "",
+    "title": "Lab Assistant - Intern",
+    "category": "Research & Lab Science",
+    "locations": [
+      "Boston, MA"
+    ],
+    "country": "United States",
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Boston-MA/Lab-Assistant_2642271",
+    "active": true,
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "date_posted": 1795996800,
+    "date_updated": 1796090912,
+    "last_seen": 1796090912,
+    "misses": 0
+  },
+  {
+    "id": "7a251310-32fe-4cef-b19a-aeb7e831ee34",
+    "source": "bot",
+    "ats_key": "wd:labcorp:2642272",
+    "company_name": "Labcorp",
+    "company_url": "",
+    "title": "Lab Assistant - Intern",
+    "category": "Research & Lab Science",
+    "locations": [
+      "Boston, MA"
+    ],
+    "country": "United States",
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Boston-MA/Lab-Assistant_2642272",
+    "active": true,
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "date_posted": 1795996800,
+    "date_updated": 1796090912,
+    "last_seen": 1796090912,
+    "misses": 0
+  },
+  {
+    "id": "8070e71b-978e-4b9e-960d-23edafeeb86f",
+    "source": "bot",
+    "ats_key": "wd:roche:202611-130280",
+    "company_name": "Genentech",
+    "company_url": "",
+    "title": "2027 Summer Intern - Translational Medicine",
+    "category": "Research & Lab Science",
+    "locations": [
+      "South San Francisco"
+    ],
+    "country": "United States",
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Medicine_202611-130280",
+    "active": true,
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "date_posted": 1795996800,
+    "date_updated": 1796090912,
+    "last_seen": 1796090912,
+    "misses": 0
+  },
+  {
     "id": "33c72be2-dd3a-4b04-b7d4-da54ed8002a7",
     "source": "bot",
     "ats_key": "wd:labcorp:2638560",
@@ -22,7 +247,7 @@
     "degrees": [],
     "date_posted": 1795910400,
     "date_updated": 1795997969,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -47,7 +272,7 @@
     "degrees": [],
     "date_posted": 1795690559,
     "date_updated": 1795690559,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -72,7 +297,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -91,14 +316,14 @@
       "Summer 2027"
     ],
     "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Intern--Mechanical-Engineering_R572896",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1795564800,
-    "date_updated": 1795652576,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "c8250b49-44fa-4572-85a6-631ba9fadd7c",
@@ -122,7 +347,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795616716,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -147,7 +372,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -172,7 +397,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -198,7 +423,7 @@
     "date_posted": 1795564800,
     "date_updated": 1795652576,
     "last_seen": 1796038729,
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "126fb167-7e16-469b-a7ed-a4b42aa69a6d",
@@ -222,7 +447,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795616716,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -247,7 +472,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795616716,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -272,7 +497,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795616716,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -297,7 +522,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795616716,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -322,7 +547,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795616716,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -347,7 +572,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -372,7 +597,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795690559,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -398,7 +623,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -410,8 +635,7 @@
     "title": "Medicinal Chemistry, Synthetic Methodology Fall 2027 Co-op",
     "category": "Research & Lab Science",
     "locations": [
-      "Cambridge Crossing, MA",
-      "Devens, MA"
+      "Cambridge Crossing, MA"
     ],
     "country": "United States",
     "terms": [
@@ -424,7 +648,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -449,7 +673,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -474,7 +698,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -499,7 +723,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -526,7 +750,7 @@
     "date_posted": 1795564800,
     "date_updated": 1795652576,
     "last_seen": 1796038729,
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "b80629a9-64c5-42b8-9766-875b7700fbc2",
@@ -550,7 +774,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -575,7 +799,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -600,7 +824,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -625,7 +849,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -650,7 +874,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -675,7 +899,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -700,7 +924,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -725,7 +949,7 @@
     "degrees": [],
     "date_posted": 1795564800,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -750,7 +974,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -775,7 +999,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -800,7 +1024,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -825,7 +1049,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -850,7 +1074,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -875,7 +1099,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -900,7 +1124,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -925,7 +1149,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -950,7 +1174,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -975,7 +1199,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1000,7 +1224,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1025,7 +1249,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1050,7 +1274,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1075,7 +1299,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1100,7 +1324,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1125,7 +1349,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1150,7 +1374,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1175,7 +1399,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1200,7 +1424,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795573855,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1225,7 +1449,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795542490,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1250,7 +1474,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795542490,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1275,7 +1499,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795542490,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1300,7 +1524,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795542490,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1325,7 +1549,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795542490,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1350,7 +1574,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795573855,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1375,7 +1599,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795542490,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1400,7 +1624,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795573855,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1425,7 +1649,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795573855,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1450,7 +1674,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795573855,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1475,7 +1699,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795542490,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1500,7 +1724,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795542490,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1525,7 +1749,7 @@
     "degrees": [],
     "date_posted": 1795478400,
     "date_updated": 1795542490,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1551,7 +1775,7 @@
     "degrees": [],
     "date_posted": 1795444311,
     "date_updated": 1795464981,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1571,14 +1795,14 @@
       "Summer 2027"
     ],
     "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Co-op-Global-Medical-Affairs-Alliance-Immunology--Cambridge--MA_R2865078",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1795392000,
-    "date_updated": 1795464981,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "d31972b0-d6c2-4583-8b0f-2915fdc30d3c",
@@ -1627,7 +1851,7 @@
     "degrees": [],
     "date_posted": 1795392000,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1653,7 +1877,7 @@
     "degrees": [],
     "date_posted": 1795392000,
     "date_updated": 1795464981,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1754,7 +1978,7 @@
     "degrees": [],
     "date_posted": 1795392000,
     "date_updated": 1795464981,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1779,7 +2003,7 @@
     "degrees": [],
     "date_posted": 1795392000,
     "date_updated": 1795464981,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1804,7 +2028,7 @@
     "degrees": [],
     "date_posted": 1795392000,
     "date_updated": 1795464981,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1829,7 +2053,7 @@
     "degrees": [],
     "date_posted": 1795392000,
     "date_updated": 1795464981,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1856,7 +2080,7 @@
     ],
     "date_posted": 1795392000,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1882,7 +2106,7 @@
     "date_posted": 1795392000,
     "date_updated": 1795495825,
     "last_seen": 1796038729,
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "5a578c1b-4202-4710-9a6a-497ce7da2bfe",
@@ -1906,7 +2130,7 @@
     "degrees": [],
     "date_posted": 1795392000,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1931,7 +2155,7 @@
     "degrees": [],
     "date_posted": 1795392000,
     "date_updated": 1795464981,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1956,7 +2180,7 @@
     "degrees": [],
     "date_posted": 1795392000,
     "date_updated": 1795464981,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -1981,7 +2205,7 @@
     "degrees": [],
     "date_posted": 1795392000,
     "date_updated": 1795464981,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2006,7 +2230,7 @@
     "degrees": [],
     "date_posted": 1795392000,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2033,7 +2257,7 @@
     ],
     "date_posted": 1795211407,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2060,7 +2284,7 @@
     ],
     "date_posted": 1795211407,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2085,7 +2309,7 @@
     "degrees": [],
     "date_posted": 1795179349,
     "date_updated": 1795179349,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2110,7 +2334,7 @@
     "degrees": [],
     "date_posted": 1795179349,
     "date_updated": 1795179349,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2135,7 +2359,7 @@
     "degrees": [],
     "date_posted": 1795179349,
     "date_updated": 1795179349,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2160,7 +2384,7 @@
     "degrees": [],
     "date_posted": 1795179349,
     "date_updated": 1795179349,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2210,7 +2434,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2235,7 +2459,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2260,7 +2484,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2310,7 +2534,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2335,7 +2559,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2360,7 +2584,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2385,7 +2609,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2410,7 +2634,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2435,7 +2659,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2460,7 +2684,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2479,14 +2703,14 @@
       "Summer 2027"
     ],
     "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Oncology-Discovery-BioSciences-Intern_R1608776",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1795132800,
-    "date_updated": 1795211407,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "1dbe99f9-0b78-450d-b470-c6565e91bc89",
@@ -2510,7 +2734,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2535,7 +2759,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2560,7 +2784,7 @@
     "degrees": [],
     "date_posted": 1795132800,
     "date_updated": 1795211407,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2660,7 +2884,7 @@
     "degrees": [],
     "date_posted": 1795046400,
     "date_updated": 1795144713,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2685,7 +2909,7 @@
     "degrees": [],
     "date_posted": 1795046400,
     "date_updated": 1795120772,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2710,7 +2934,7 @@
     "degrees": [],
     "date_posted": 1795046400,
     "date_updated": 1795144713,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2735,7 +2959,7 @@
     "degrees": [],
     "date_posted": 1795046400,
     "date_updated": 1795120772,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2760,7 +2984,7 @@
     "degrees": [],
     "date_posted": 1795046400,
     "date_updated": 1795144713,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2785,7 +3009,7 @@
     "degrees": [],
     "date_posted": 1795046400,
     "date_updated": 1795144713,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2804,14 +3028,14 @@
       "Summer 2027"
     ],
     "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Engineered-Cell-Therapy-Discovery_R1608732",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1795046400,
-    "date_updated": 1795120772,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "a2764d22-bbfc-47e4-b6fc-f6701dec3cc0",
@@ -2854,14 +3078,14 @@
       "Summer 2027"
     ],
     "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Research--Discovery---Engineering-_R1608728",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1795046400,
-    "date_updated": 1795120772,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "7ca7d314-10ba-4c37-a330-a8d394e03f92",
@@ -2885,7 +3109,7 @@
     "degrees": [],
     "date_posted": 1795046400,
     "date_updated": 1795144713,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2910,7 +3134,7 @@
     "degrees": [],
     "date_posted": 1795046400,
     "date_updated": 1795120772,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2935,7 +3159,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795027937,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2960,7 +3184,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795027937,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -2985,7 +3209,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795027937,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3010,7 +3234,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795027937,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3035,7 +3259,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795027937,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3089,7 +3313,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795027937,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3109,14 +3333,14 @@
       "Summer 2027"
     ],
     "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Westborough-MA/Intern---Bioinformatics-Scientist_2638415-1",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Does Not Offer Sponsorship",
     "degrees": [],
     "date_posted": 1794960000,
-    "date_updated": 1795083826,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "bb3dfa5d-2053-4e48-95dd-19e20837ca7b",
@@ -3174,7 +3398,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795053169,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3199,7 +3423,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795053169,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3304,7 +3528,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795027937,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3329,7 +3553,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795027937,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3354,7 +3578,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795027937,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3379,7 +3603,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795053169,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3404,7 +3628,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795053169,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3429,7 +3653,7 @@
     "degrees": [],
     "date_posted": 1794960000,
     "date_updated": 1795027937,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3481,7 +3705,7 @@
     ],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3508,7 +3732,7 @@
     ],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3535,7 +3759,7 @@
     ],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3560,7 +3784,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3585,7 +3809,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3610,7 +3834,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3635,7 +3859,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3660,7 +3884,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3685,7 +3909,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3710,7 +3934,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3735,7 +3959,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3760,7 +3984,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3785,7 +4009,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3810,7 +4034,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3835,7 +4059,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3860,7 +4084,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3885,7 +4109,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794937104,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3910,7 +4134,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -3935,7 +4159,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4060,7 +4284,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4110,7 +4334,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4135,7 +4359,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4160,7 +4384,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4185,7 +4409,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4210,7 +4434,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4235,7 +4459,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4260,7 +4484,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4285,7 +4509,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4335,7 +4559,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794937104,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4360,7 +4584,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4385,7 +4609,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4410,7 +4634,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4435,7 +4659,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4460,7 +4684,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4485,7 +4709,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4510,7 +4734,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4535,7 +4759,7 @@
     "degrees": [],
     "date_posted": 1794873600,
     "date_updated": 1794963536,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4560,7 +4784,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4585,7 +4809,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4610,7 +4834,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4635,7 +4859,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4660,7 +4884,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4735,7 +4959,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4760,7 +4984,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4889,7 +5113,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4914,7 +5138,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4939,7 +5163,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -4989,7 +5213,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -5014,7 +5238,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -5065,7 +5289,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -5090,7 +5314,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -5115,7 +5339,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -5140,7 +5364,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -5166,7 +5390,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -5191,7 +5415,7 @@
     "degrees": [],
     "date_posted": 1794805200,
     "date_updated": 1794871544,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -5216,7 +5440,7 @@
     "degrees": [],
     "date_posted": 1794787200,
     "date_updated": 1794902221,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -5241,7 +5465,7 @@
     "degrees": [],
     "date_posted": 1794787200,
     "date_updated": 1794902221,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -5265,7 +5489,7 @@
     "degrees": [],
     "date_posted": 1794583409,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -5290,7 +5514,7 @@
     "degrees": [],
     "date_posted": 1794583400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -5315,7 +5539,7 @@
     "degrees": [],
     "date_posted": 1794583392,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -5334,14 +5558,14 @@
       "Summer 2027"
     ],
     "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-Intern-2027--Pathobiology_REQ-31423-1",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Does Not Offer Sponsorship",
     "degrees": [],
     "date_posted": 1794546000,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -5441,7 +5665,7 @@
     "date_posted": 1794546000,
     "date_updated": 1794799239,
     "last_seen": 1796038729,
-    "misses": 0,
+    "misses": 1,
     "country": "United States"
   },
   {
@@ -5490,7 +5714,7 @@
     "degrees": [],
     "date_posted": 1794546000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -5517,7 +5741,7 @@
     ],
     "date_posted": 1794546000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -5672,7 +5896,7 @@
     "degrees": [],
     "date_posted": 1794546000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -5727,7 +5951,7 @@
     "degrees": [],
     "date_posted": 1794546000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -5778,7 +6002,7 @@
     "degrees": [],
     "date_posted": 1794546000,
     "date_updated": 1794804114,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -5803,7 +6027,7 @@
     "degrees": [],
     "date_posted": 1794546000,
     "date_updated": 1794804114,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -5983,7 +6207,7 @@
     "degrees": [],
     "date_posted": 1794546000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6033,7 +6257,7 @@
     "degrees": [],
     "date_posted": 1794459600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6085,7 +6309,7 @@
     "degrees": [],
     "date_posted": 1794459600,
     "date_updated": 1794804114,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -6103,16 +6327,16 @@
       "Summer 2027"
     ],
     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---New-Haven---CT/Summer-2027-Pharmaceutical-Development-Summer-Intern-PhD_R-264287-1",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [
       "PhD"
     ],
     "date_posted": 1794459600,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -6130,14 +6354,14 @@
       "Summer 2027"
     ],
     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Small-Molecule-Oncology-Bioscience-Intern_R-264286",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1794459600,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -6155,14 +6379,14 @@
       "Summer 2027"
     ],
     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Automation-Technician-Intern_R-264285",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1794459600,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -6180,14 +6404,14 @@
       "Summer 2027"
     ],
     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Boston---MA/Summer-2027-Innovation-and-AI-Transformation-Intern_R-264282-1",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1794459600,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -6206,14 +6430,14 @@
       "Summer 2027"
     ],
     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Global-Technical-Operations--GTO--Summer-Internships_R-264280",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1794459600,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -6231,16 +6455,16 @@
       "Summer 2027"
     ],
     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Boston---MA/Summer-2027-Quantitative-Intern-PhD_R-264278",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [
       "PhD"
     ],
     "date_posted": 1794459600,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -6258,14 +6482,14 @@
       "Summer 2027"
     ],
     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---New-Haven---CT/Summer-2027-Analytical-Development---Quality-Control-Intern_R-264277-1",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1794459600,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -6283,16 +6507,16 @@
       "Summer 2027"
     ],
     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Boston---MA/Summer-2027-Biostatistics-Intern-PhD_R-264273-1",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [
       "PhD"
     ],
     "date_posted": 1794459600,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -6316,7 +6540,7 @@
     "degrees": [],
     "date_posted": 1794459600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6341,7 +6565,7 @@
     "degrees": [],
     "date_posted": 1794459600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6366,7 +6590,7 @@
     "degrees": [],
     "date_posted": 1794459600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6542,7 +6766,7 @@
     "degrees": [],
     "date_posted": 1794373200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6642,7 +6866,7 @@
     "degrees": [],
     "date_posted": 1794373200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6667,14 +6891,14 @@
       "Summer 2027"
     ],
     "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Data---Quantitative-Sciences-Intern-Summer-2027_R1608215",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Does Not Offer Sponsorship",
     "degrees": [],
     "date_posted": 1794373200,
-    "date_updated": 1795144713,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -6698,7 +6922,7 @@
     "degrees": [],
     "date_posted": 1794373200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6723,7 +6947,7 @@
     "degrees": [],
     "date_posted": 1794373200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6748,7 +6972,7 @@
     "degrees": [],
     "date_posted": 1794373200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6773,7 +6997,7 @@
     "degrees": [],
     "date_posted": 1794373200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6823,7 +7047,7 @@
     "degrees": [],
     "date_posted": 1794286800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6848,7 +7072,7 @@
     "degrees": [],
     "date_posted": 1794286800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -6925,7 +7149,7 @@
     "degrees": [],
     "date_posted": 1794286800,
     "date_updated": 1794804114,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -6999,7 +7223,7 @@
     "degrees": [],
     "date_posted": 1794286800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7074,7 +7298,7 @@
     "degrees": [],
     "date_posted": 1794286800,
     "date_updated": 1794802589,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7101,7 +7325,7 @@
     ],
     "date_posted": 1794286800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7152,7 +7376,7 @@
     "degrees": [],
     "date_posted": 1794286800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7177,7 +7401,7 @@
     "degrees": [],
     "date_posted": 1794249076,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -7202,7 +7426,7 @@
     "degrees": [],
     "date_posted": 1794248995,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -7277,7 +7501,7 @@
     "degrees": [],
     "date_posted": 1794200400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7302,7 +7526,7 @@
     "degrees": [],
     "date_posted": 1794200400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7402,7 +7626,7 @@
     "degrees": [],
     "date_posted": 1794200400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7427,7 +7651,7 @@
     "degrees": [],
     "date_posted": 1794200400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7480,7 +7704,7 @@
     "degrees": [],
     "date_posted": 1794200400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7524,14 +7748,14 @@
       "Summer 2027"
     ],
     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/US-Medical-Affairs--Tumor-Drivers---Resistance-Intern_R-263835",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1794200400,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -7555,7 +7779,7 @@
     "degrees": [],
     "date_posted": 1794200400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7605,7 +7829,7 @@
     "degrees": [],
     "date_posted": 1793992748,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -7656,7 +7880,7 @@
     "degrees": [],
     "date_posted": 1793941200,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -7680,7 +7904,7 @@
     "degrees": [],
     "date_posted": 1793941200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7730,7 +7954,7 @@
     "degrees": [],
     "date_posted": 1793854800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7755,7 +7979,7 @@
     "degrees": [],
     "date_posted": 1793854800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7780,7 +8004,7 @@
     "degrees": [],
     "date_posted": 1793854800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7805,7 +8029,7 @@
     "degrees": [],
     "date_posted": 1793854800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7856,7 +8080,7 @@
     "degrees": [],
     "date_posted": 1793854800,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -7880,7 +8104,7 @@
     "degrees": [],
     "date_posted": 1793854800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7930,7 +8154,7 @@
     "degrees": [],
     "date_posted": 1793854800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -7980,7 +8204,7 @@
     "degrees": [],
     "date_posted": 1793854800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8007,7 +8231,7 @@
     ],
     "date_posted": 1793768400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8109,7 +8333,7 @@
     ],
     "date_posted": 1793768400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8136,7 +8360,7 @@
     ],
     "date_posted": 1793768400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8149,8 +8373,7 @@
     "title": "Medicinal Chemistry Fall 2027 Co-op (Undergrad)",
     "category": "Research & Lab Science",
     "locations": [
-      "Cambridge Crossing, MA",
-      "Devens, MA"
+      "Cambridge Crossing, MA"
     ],
     "terms": [
       "Fall 2027"
@@ -8162,7 +8385,7 @@
     "degrees": [],
     "date_posted": 1793768400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8267,7 +8490,7 @@
     "degrees": [],
     "date_posted": 1793768400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8292,7 +8515,7 @@
     "degrees": [],
     "date_posted": 1793768400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8318,7 +8541,7 @@
     "degrees": [],
     "date_posted": 1793682000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8343,7 +8566,7 @@
     "degrees": [],
     "date_posted": 1793682000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8418,7 +8641,7 @@
     "degrees": [],
     "date_posted": 1793682000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8462,14 +8685,14 @@
       "Summer 2027"
     ],
     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/US-Medical-Affairs--AI---Knowledge-Experience-Intern_R-263260",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1793682000,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -8568,7 +8791,7 @@
     "degrees": [],
     "date_posted": 1793682000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8594,7 +8817,7 @@
     "degrees": [],
     "date_posted": 1793626624,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -8645,7 +8868,7 @@
     "degrees": [],
     "date_posted": 1793595600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8674,7 +8897,7 @@
     "degrees": [],
     "date_posted": 1793595600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8699,7 +8922,7 @@
     "degrees": [],
     "date_posted": 1793595600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8724,7 +8947,7 @@
     "degrees": [],
     "date_posted": 1793595600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8749,7 +8972,7 @@
     "degrees": [],
     "date_posted": 1793595600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8774,7 +8997,7 @@
     "degrees": [],
     "date_posted": 1793595600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8793,14 +9016,14 @@
       "Summer 2027"
     ],
     "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Clinical-Flow-Cytometry-Intern_R1608049",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1793595600,
-    "date_updated": 1795464981,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -8825,7 +9048,7 @@
     "date_posted": 1793595600,
     "date_updated": 1794799239,
     "last_seen": 1796038729,
-    "misses": 0,
+    "misses": 1,
     "country": "United States"
   },
   {
@@ -8849,7 +9072,7 @@
     "degrees": [],
     "date_posted": 1793595600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8875,7 +9098,7 @@
     "degrees": [],
     "date_posted": 1793595600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -8926,7 +9149,7 @@
     "degrees": [],
     "date_posted": 1793388154,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -8952,7 +9175,7 @@
     "degrees": [],
     "date_posted": 1793364490,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -8978,7 +9201,7 @@
     "degrees": [],
     "date_posted": 1793363762,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -9004,7 +9227,7 @@
     "date_posted": 1793363736,
     "date_updated": 1794799239,
     "last_seen": 1796038729,
-    "misses": 0,
+    "misses": 1,
     "country": ""
   },
   {
@@ -9029,7 +9252,7 @@
     "date_posted": 1793332800,
     "date_updated": 1794799239,
     "last_seen": 1796038729,
-    "misses": 0,
+    "misses": 1,
     "country": "United States"
   },
   {
@@ -9053,7 +9276,7 @@
     "degrees": [],
     "date_posted": 1793332800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -9128,7 +9351,7 @@
     "degrees": [],
     "date_posted": 1793332800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -9153,7 +9376,7 @@
     "degrees": [],
     "date_posted": 1793246400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -9173,14 +9396,14 @@
       "Co-op / Off-Cycle"
     ],
     "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Discovery-Neuroscience---Co-op_R418834",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1793246400,
-    "date_updated": 1794800280,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "89d95494-a2ef-4d7c-92f5-16a12a2d7cd8",
@@ -9228,7 +9451,7 @@
     "degrees": [],
     "date_posted": 1793246400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -9328,7 +9551,7 @@
     "degrees": [],
     "date_posted": 1793246400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -9354,7 +9577,7 @@
     "degrees": [],
     "date_posted": 1793206517,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -9379,7 +9602,7 @@
     "degrees": [],
     "date_posted": 1793206490,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -9404,7 +9627,7 @@
     "degrees": [],
     "date_posted": 1793206456,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -9455,7 +9678,7 @@
     "degrees": [],
     "date_posted": 1793160000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -9481,7 +9704,7 @@
     "degrees": [],
     "date_posted": 1793160000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -9559,7 +9782,7 @@
     "degrees": [],
     "date_posted": 1793160000,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -9585,7 +9808,7 @@
     "degrees": [],
     "date_posted": 1793160000,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -9611,7 +9834,7 @@
     "degrees": [],
     "date_posted": 1793160000,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -9636,7 +9859,7 @@
     "degrees": [],
     "date_posted": 1793160000,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -9661,7 +9884,7 @@
     "degrees": [],
     "date_posted": 1793160000,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -9686,7 +9909,7 @@
     "degrees": [],
     "date_posted": 1793160000,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -9710,7 +9933,7 @@
     "degrees": [],
     "date_posted": 1793108078,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -9735,7 +9958,7 @@
     "degrees": [],
     "date_posted": 1793107950,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -9760,7 +9983,7 @@
     "degrees": [],
     "date_posted": 1793073600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -9785,7 +10008,7 @@
     "degrees": [],
     "date_posted": 1793073600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -9813,7 +10036,7 @@
     "degrees": [],
     "date_posted": 1793073600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -9833,14 +10056,14 @@
       "Co-op / Off-Cycle"
     ],
     "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program-Neuroscience-Discovery-Co-op_R418839",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1793073600,
-    "date_updated": 1794800280,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "66ed5ba8-49fd-4acf-a2bc-ef6d62fd2b44",
@@ -9912,8 +10135,8 @@
     "degrees": [],
     "date_posted": 1793073600,
     "date_updated": 1794799239,
-    "last_seen": 1795997969,
-    "misses": 1,
+    "last_seen": 1796090912,
+    "misses": 0,
     "country": "United States"
   },
   {
@@ -9963,7 +10186,7 @@
     "degrees": [],
     "date_posted": 1793073600,
     "date_updated": 1795495825,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 1
   },
   {
@@ -10039,7 +10262,7 @@
     "degrees": [],
     "date_posted": 1793073600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -10064,7 +10287,7 @@
     "degrees": [],
     "date_posted": 1793073600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -10089,7 +10312,7 @@
     "degrees": [],
     "date_posted": 1793073600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -10114,7 +10337,7 @@
     "degrees": [],
     "date_posted": 1793052186,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -10141,7 +10364,7 @@
     "degrees": [],
     "date_posted": 1793047910,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -10167,7 +10390,7 @@
     "degrees": [],
     "date_posted": 1793047897,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -10192,7 +10415,7 @@
     "degrees": [],
     "date_posted": 1793047856,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -10242,7 +10465,7 @@
     "degrees": [],
     "date_posted": 1793047812,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -10267,7 +10490,7 @@
     "degrees": [],
     "date_posted": 1793047799,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -10292,7 +10515,7 @@
     "degrees": [],
     "date_posted": 1793047672,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -10312,14 +10535,14 @@
       "Summer 2027"
     ],
     "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Finance-Summer-Associate_202610-126855",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1792987200,
-    "date_updated": 1794801453,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "75bc916a-c1bf-4fc4-99ae-38026b1e9e14",
@@ -10392,7 +10615,7 @@
     "degrees": [],
     "date_posted": 1792987200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -10596,7 +10819,7 @@
     "degrees": [],
     "date_posted": 1792728000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -10621,7 +10844,7 @@
     "degrees": [],
     "date_posted": 1792728000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -10647,7 +10870,7 @@
     "degrees": [],
     "date_posted": 1792728000,
     "date_updated": 1794804114,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -10721,7 +10944,7 @@
     "degrees": [],
     "date_posted": 1792693505,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -10848,7 +11071,7 @@
     "degrees": [],
     "date_posted": 1792641600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -10873,7 +11096,7 @@
     "degrees": [],
     "date_posted": 1792641600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -10899,7 +11122,7 @@
     "degrees": [],
     "date_posted": 1792555200,
     "date_updated": 1794801453,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -10973,7 +11196,7 @@
     "degrees": [],
     "date_posted": 1792468800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11054,7 +11277,7 @@
     ],
     "date_posted": 1792382400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11104,7 +11327,7 @@
     "degrees": [],
     "date_posted": 1792382400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11155,7 +11378,7 @@
     "date_posted": 1792382400,
     "date_updated": 1794799239,
     "last_seen": 1796038729,
-    "misses": 0,
+    "misses": 1,
     "country": "United States"
   },
   {
@@ -11305,7 +11528,7 @@
     "degrees": [],
     "date_posted": 1792123200,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -11354,7 +11577,7 @@
     "degrees": [],
     "date_posted": 1792036800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11379,7 +11602,7 @@
     "degrees": [],
     "date_posted": 1792036800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11404,7 +11627,7 @@
     "degrees": [],
     "date_posted": 1792036800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11429,7 +11652,7 @@
     "degrees": [],
     "date_posted": 1792036800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11454,7 +11677,7 @@
     "degrees": [],
     "date_posted": 1792036800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11479,7 +11702,7 @@
     "degrees": [],
     "date_posted": 1792036800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11532,7 +11755,7 @@
     ],
     "date_posted": 1792036800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11558,7 +11781,7 @@
     "degrees": [],
     "date_posted": 1792036800,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -11785,7 +12008,7 @@
     "degrees": [],
     "date_posted": 1791518400,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -11810,7 +12033,7 @@
     "degrees": [],
     "date_posted": 1791518400,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -11834,7 +12057,7 @@
     "degrees": [],
     "date_posted": 1791518400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11859,7 +12082,7 @@
     "degrees": [],
     "date_posted": 1791518400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11911,7 +12134,7 @@
     "degrees": [],
     "date_posted": 1791432000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -11937,7 +12160,7 @@
     "date_posted": 1791345600,
     "date_updated": 1794799239,
     "last_seen": 1796038729,
-    "misses": 0,
+    "misses": 1,
     "country": "United States"
   },
   {
@@ -11987,7 +12210,7 @@
     "date_posted": 1791345600,
     "date_updated": 1794799239,
     "last_seen": 1796038729,
-    "misses": 0,
+    "misses": 1,
     "country": "United States"
   },
   {
@@ -12013,7 +12236,7 @@
     ],
     "date_posted": 1791345600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12064,7 +12287,7 @@
     "degrees": [],
     "date_posted": 1791259200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12089,7 +12312,7 @@
     "degrees": [],
     "date_posted": 1791172800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12165,7 +12388,7 @@
     "degrees": [],
     "date_posted": 1791172800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12219,7 +12442,7 @@
     ],
     "date_posted": 1791172800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12269,7 +12492,7 @@
     "degrees": [],
     "date_posted": 1790919703,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -12294,7 +12517,7 @@
     "degrees": [],
     "date_posted": 1790919349,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -12320,7 +12543,7 @@
     "degrees": [],
     "date_posted": 1790913600,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -12345,7 +12568,7 @@
     "degrees": [],
     "date_posted": 1790913600,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -12370,7 +12593,7 @@
     "degrees": [],
     "date_posted": 1790913600,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -12395,7 +12618,7 @@
     "degrees": [],
     "date_posted": 1790913600,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -12420,7 +12643,7 @@
     "date_posted": 1790913600,
     "date_updated": 1794799239,
     "last_seen": 1796038729,
-    "misses": 0,
+    "misses": 1,
     "country": "United States"
   },
   {
@@ -12470,7 +12693,7 @@
     "degrees": [],
     "date_posted": 1790827200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12495,7 +12718,7 @@
     "degrees": [],
     "date_posted": 1790827200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12520,7 +12743,7 @@
     "degrees": [],
     "date_posted": 1790827200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12547,7 +12770,7 @@
     "degrees": [],
     "date_posted": 1790772393,
     "date_updated": 1794876296,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -12596,7 +12819,7 @@
     "degrees": [],
     "date_posted": 1790740800,
     "date_updated": 1795573855,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12646,7 +12869,7 @@
     "degrees": [],
     "date_posted": 1790740800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12665,14 +12888,14 @@
       "Summer 2027"
     ],
     "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Frederick---MD/Undergraduate-Summer-Internships-in-Frederick--MD_R-260811",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1790740800,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -12696,7 +12919,7 @@
     "degrees": [],
     "date_posted": 1790740800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12722,7 +12945,7 @@
     "degrees": [],
     "date_posted": 1790654400,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -12746,7 +12969,7 @@
     "degrees": [],
     "date_posted": 1790654400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12771,7 +12994,7 @@
     "degrees": [],
     "date_posted": 1790654400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12796,7 +13019,7 @@
     "degrees": [],
     "date_posted": 1790654400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12821,7 +13044,7 @@
     "degrees": [],
     "date_posted": 1790654400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12846,7 +13069,7 @@
     "degrees": [],
     "date_posted": 1790654400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12896,7 +13119,7 @@
     "degrees": [],
     "date_posted": 1790654400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12921,7 +13144,7 @@
     "degrees": [],
     "date_posted": 1790654400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -12975,7 +13198,7 @@
     ],
     "date_posted": 1790568000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13001,7 +13224,7 @@
     "degrees": [],
     "date_posted": 1790568000,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -13027,7 +13250,7 @@
     ],
     "date_posted": 1790568000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13077,7 +13300,7 @@
     "degrees": [],
     "date_posted": 1790348861,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -13152,7 +13375,7 @@
     "degrees": [],
     "date_posted": 1790222400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13306,7 +13529,7 @@
     "degrees": [],
     "date_posted": 1790049600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13332,7 +13555,7 @@
     "degrees": [],
     "date_posted": 1790049600,
     "date_updated": 1795542490,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -13389,7 +13612,7 @@
     ],
     "date_posted": 1789963200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13442,7 +13665,7 @@
     "date_posted": 1789704000,
     "date_updated": 1794800280,
     "last_seen": 1796038729,
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "1f21760c-429a-4071-9332-a3664f66635e",
@@ -13466,7 +13689,7 @@
     "degrees": [],
     "date_posted": 1789617600,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -13491,7 +13714,7 @@
     "degrees": [],
     "date_posted": 1789617600,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -13515,7 +13738,7 @@
     "degrees": [],
     "date_posted": 1789531200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13540,7 +13763,7 @@
     "degrees": [],
     "date_posted": 1789531200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13565,7 +13788,7 @@
     "degrees": [],
     "date_posted": 1789531200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13594,7 +13817,7 @@
     ],
     "date_posted": 1789531200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13694,7 +13917,7 @@
     "degrees": [],
     "date_posted": 1789444800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13719,7 +13942,7 @@
     "degrees": [],
     "date_posted": 1789444800,
     "date_updated": 1795120772,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13844,7 +14067,7 @@
     "degrees": [],
     "date_posted": 1789099200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13869,7 +14092,7 @@
     "degrees": [],
     "date_posted": 1789099200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13894,7 +14117,7 @@
     "degrees": [],
     "date_posted": 1789099200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13944,7 +14167,7 @@
     "degrees": [],
     "date_posted": 1789099200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13969,7 +14192,7 @@
     "degrees": [],
     "date_posted": 1789099200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -13994,7 +14217,7 @@
     "degrees": [],
     "date_posted": 1789099200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14019,7 +14242,7 @@
     "degrees": [],
     "date_posted": 1789099200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14044,7 +14267,7 @@
     "degrees": [],
     "date_posted": 1789099200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14069,7 +14292,7 @@
     "degrees": [],
     "date_posted": 1789099200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14172,7 +14395,7 @@
     "degrees": [],
     "date_posted": 1789012800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14223,7 +14446,7 @@
     "degrees": [],
     "date_posted": 1789012800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14248,7 +14471,7 @@
     "degrees": [],
     "date_posted": 1789012800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14274,7 +14497,7 @@
     "date_posted": 1789012800,
     "date_updated": 1794799239,
     "last_seen": 1796038729,
-    "misses": 0,
+    "misses": 1,
     "country": "United States"
   },
   {
@@ -14299,7 +14522,7 @@
     "degrees": [],
     "date_posted": 1789012800,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -14324,7 +14547,7 @@
     "degrees": [],
     "date_posted": 1789012800,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -14349,7 +14572,7 @@
     "degrees": [],
     "date_posted": 1789012800,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -14554,7 +14777,7 @@
     "date_posted": 1788926400,
     "date_updated": 1794802589,
     "last_seen": 1796038729,
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "fcc82f7b-9d82-42d1-bd5c-8406922e1b59",
@@ -14577,7 +14800,7 @@
     "degrees": [],
     "date_posted": 1788926400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14627,7 +14850,7 @@
     "degrees": [],
     "date_posted": 1788926400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14652,7 +14875,7 @@
     "degrees": [],
     "date_posted": 1788926400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14677,7 +14900,7 @@
     "degrees": [],
     "date_posted": 1788926400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14703,7 +14926,7 @@
     "degrees": [],
     "date_posted": 1788926400,
     "date_updated": 1794804114,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -14757,7 +14980,7 @@
     "date_posted": 1788926400,
     "date_updated": 1794799239,
     "last_seen": 1796038729,
-    "misses": 0,
+    "misses": 1,
     "country": "United States"
   },
   {
@@ -14781,7 +15004,7 @@
     "degrees": [],
     "date_posted": 1788926400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14807,7 +15030,7 @@
     "degrees": [],
     "date_posted": 1788926400,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -14831,7 +15054,7 @@
     "degrees": [],
     "date_posted": 1788840000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -14908,7 +15131,7 @@
     "degrees": [],
     "date_posted": 1788840000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -15140,7 +15363,7 @@
     "degrees": [],
     "date_posted": 1788840000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -15190,7 +15413,7 @@
     "degrees": [],
     "date_posted": 1788840000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -15292,7 +15515,7 @@
     "degrees": [],
     "date_posted": 1788494400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -15317,7 +15540,7 @@
     "degrees": [],
     "date_posted": 1788494400,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -15472,7 +15695,7 @@
     "degrees": [],
     "date_posted": 1788408000,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -15486,10 +15709,12 @@
     "category": "Engineering, Manufacturing & Quality",
     "locations": [
       "St. Paul, MN",
+      "United States > Sunnyvale : 645-647 Almanor Ave",
+      "Plymouth, MN",
+      "United States > Massachusetts > Westford : 4 Robbins Road",
       "Sylmar, CA",
       "Irving, TX",
-      "Pleasanton, CA",
-      "Plymouth, MN"
+      "Pleasanton, CA"
     ],
     "terms": [
       "Winter 2027"
@@ -15501,8 +15726,8 @@
     "degrees": [],
     "date_posted": 1788408000,
     "date_updated": 1794799239,
-    "last_seen": 1795997969,
-    "misses": 1,
+    "last_seen": 1796090912,
+    "misses": 0,
     "country": "United States"
   },
   {
@@ -16044,16 +16269,16 @@
       "Summer 2027"
     ],
     "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/New-Brunswick-New-Jersey-United-States-of-America/XMLNAME-2027-Summer-Intern---MBA-Finance-Leadership-Development-Program_R-093965",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Does Not Offer Sponsorship",
     "degrees": [
       "MBA"
     ],
     "date_posted": 1788235200,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -16152,7 +16377,7 @@
     "degrees": [],
     "date_posted": 1788235200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -16177,7 +16402,7 @@
     "degrees": [],
     "date_posted": 1788235200,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -16203,7 +16428,7 @@
     "degrees": [],
     "date_posted": 1788235200,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -16228,7 +16453,7 @@
     "degrees": [],
     "date_posted": 1788235200,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -16253,7 +16478,7 @@
     "degrees": [],
     "date_posted": 1788235200,
     "date_updated": 1794800280,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -17763,7 +17988,7 @@
     "degrees": [],
     "date_posted": 1788148800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -17788,7 +18013,7 @@
     "degrees": [],
     "date_posted": 1788148800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -17814,7 +18039,7 @@
     "degrees": [],
     "date_posted": 1788148800,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -17840,7 +18065,7 @@
     "degrees": [],
     "date_posted": 1787953965,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -17867,7 +18092,7 @@
     ],
     "date_posted": 1787889600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -17892,7 +18117,7 @@
     "degrees": [],
     "date_posted": 1787889600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -17919,7 +18144,7 @@
     ],
     "date_posted": 1787889600,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": "United States"
   },
@@ -17938,14 +18163,14 @@
       "Spring 2027"
     ],
     "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Design-and-Development-Co-Op-Spring-2027_R-095696",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1787716800,
-    "date_updated": 1794799239,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1,
+    "misses": 2,
     "country": "United States"
   },
   {
@@ -17964,14 +18189,14 @@
       "Spring 2027"
     ],
     "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Software-Engineering-Co-Op--Spring-2027_R-095741",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1787716800,
-    "date_updated": 1794800280,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "0c978aac-538e-4c6a-94a3-7053d8c94c5b",
@@ -17989,14 +18214,14 @@
       "Spring 2027"
     ],
     "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cincinnati-Ohio-United-States-of-America/Electrical-Engineer-Co-Op--Spring-2027_R-095700",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1787716800,
-    "date_updated": 1794800280,
+    "date_updated": 1796090912,
     "last_seen": 1795997969,
-    "misses": 1
+    "misses": 2
   },
   {
     "id": "2a80fdaa-8153-48bd-a19f-e62350c5f768",
@@ -18019,7 +18244,7 @@
     "degrees": [],
     "date_posted": 1787186738,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -18045,7 +18270,7 @@
     "degrees": [],
     "date_posted": 1786639977,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -18070,7 +18295,7 @@
     "degrees": [],
     "date_posted": 1786639939,
     "date_updated": 1795652576,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -18094,7 +18319,7 @@
     "degrees": [],
     "date_posted": 1771544915,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -18119,7 +18344,7 @@
     "degrees": [],
     "date_posted": 1771544557,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -18145,7 +18370,7 @@
     "degrees": [],
     "date_posted": 1771477200,
     "date_updated": 1794804114,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0
   },
   {
@@ -18169,7 +18394,7 @@
     "degrees": [],
     "date_posted": 1769609468,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -18194,7 +18419,7 @@
     "degrees": [],
     "date_posted": 1769609282,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -18219,7 +18444,7 @@
     "degrees": [],
     "date_posted": 1768328313,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   },
@@ -18244,7 +18469,7 @@
     "degrees": [],
     "date_posted": 1671069899,
     "date_updated": 1794799239,
-    "last_seen": 1796038729,
+    "last_seen": 1796090912,
     "misses": 0,
     "country": ""
   }

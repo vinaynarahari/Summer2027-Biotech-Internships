@@ -2,7 +2,7 @@
 
 [← All internships](../../README.md) · [All filters](../../filters/README.md) · 🔎 [Search & combine filters on the website](https://vinaynarahari.github.io/Summer2027-Biotech-Internships/)
 
-**8** open roles · updated Nov 30, 2026 11:40 UTC
+**8** open roles · updated Dec 01, 2026 02:10 UTC
 
 <table>
 <thead>
@@ -16,6 +16,6 @@
 <tr><td><strong>Medtronic</strong> 🔥</td><td>MBA Internship - Summer 2027 🛂 🎓</td><td>Minneapolis, MN</td><td>Summer 2027</td><td><div align="center"><a href="https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Minneapolis-Minnesota-United-States-of-America/MBA-Internship---Summer-2027_R78587-1"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2mo</td></tr>
 <tr><td><strong>Labcorp</strong></td><td>Intern - Toxicology</td><td>Saint Paul, MN</td><td>Summer 2027</td><td><div align="center"><a href="https://labcorp.wd1.myworkdayjobs.com/External/job/Saint-Paul-MN/Intern---Toxicology_2631805"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2mo</td></tr>
 <tr><td>↳</td><td>Intern - Toxicology</td><td>Saint Paul, MN</td><td>Summer 2027</td><td><div align="center"><a href="https://labcorp.wd1.myworkdayjobs.com/External/job/Saint-Paul-MN/Intern---Toxicology_2630326"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2mo</td></tr>
-<tr><td><strong>Abbott</strong> 🔥</td><td>2027 Winter Engineering Co-Op</td><td><details><summary><strong>5 locations</strong></summary>St. Paul, MN<br>Sylmar, CA<br>Irving, TX<br>Pleasanton, CA<br>Plymouth, MN</details></td><td>Winter 2027</td><td><div align="center"><a href="https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Minnesota---St-Paul/XMLNAME-2027-Winter-Engineering-Co-Op_31161074"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2mo</td></tr>
+<tr><td><strong>Abbott</strong> 🔥</td><td>2027 Winter Engineering Co-Op</td><td><details><summary><strong>7 locations</strong></summary>St. Paul, MN<br>United States &gt; Sunnyvale : 645-647 Almanor Ave<br>Plymouth, MN<br>United States &gt; Massachusetts &gt; Westford : 4 Robbins Road<br>Sylmar, CA<br>Irving, TX<br>Pleasanton, CA</details></td><td>Winter 2027</td><td><div align="center"><a href="https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Minnesota---St-Paul/XMLNAME-2027-Winter-Engineering-Co-Op_31161074"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2mo</td></tr>
 </tbody>
 </table>

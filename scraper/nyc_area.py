@@ -8,7 +8,7 @@ Rules:
 - Pure "Remote" / "Remote in NY" and statewide ("State of New Jersey") locations do not count.
 - Cities must come with their state, so "Summit, NJ" counts but "Madison, WI",
   "Bridgewater, MA" or "York, PA" don't. The only state-less names accepted are the
-  unambiguous NYC ones in NYC_ALIASES (plus a bare "New York", which ATSs use for the city).
+  unambiguous names in NO_STATE_NEEDED (some ATSs, e.g. Regeneron's, send just "TARRYTOWN").
 """
 
 from __future__ import annotations
@@ -60,9 +60,15 @@ NYC_AREA_PLACES: dict[str, set[str]] = {
     },
 }
 
-# Names that mean NYC even without a state ("Brooklyn", "NYC", "New York City").
-NYC_ALIASES = {"new york", "new york city", "nyc", "manhattan", "brooklyn", "the bronx",
-               "long island city", "staten island"}
+# Names accepted even without a state: NYC itself (a bare "New York" is how ATSs write the
+# city; the state shows up as "State of New York") plus area towns with no common
+# namesake elsewhere in the U.S. Don't add names like Summit, Madison, Princeton or Newark.
+NO_STATE_NEEDED = {
+    "new york", "new york city", "nyc", "manhattan", "brooklyn", "the bronx", "long island city",
+    "staten island", "tarrytown", "sleepy hollow", "valhalla", "white plains", "hauppauge",
+    "parsippany", "rahway", "kenilworth", "florham park", "basking ridge", "berkeley heights",
+    "plainsboro", "hoboken", "jersey city", "raritan", "mahwah", "piscataway",
+}
 
 _STATE_ABBR = {"new york": "NY", "new jersey": "NJ", "connecticut": "CT", "ny": "NY", "nj": "NJ", "ct": "CT"}
 _US = {"united states", "united states of america", "usa", "us", "u.s.", "u.s.a."}
@@ -86,7 +92,7 @@ def location_in_nyc_area(loc: str) -> bool:
     if not parts:
         return False
     if len(parts) == 1:
-        return _norm_city(parts[0]) in NYC_ALIASES
+        return _norm_city(parts[0]) in NO_STATE_NEEDED
     state = _STATE_ABBR.get(parts[-1].lower())
     if not state:
         return False

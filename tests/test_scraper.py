@@ -158,11 +158,12 @@ class NycArea(unittest.TestCase):
         "Hauppauge, NY", "Rahway, NJ", "Rahway, New Jersey", "Kenilworth, NJ", "Jersey City, NJ",
         "Summit West, NJ", "Princeton, NJ 08540", "Bridgewater Township, NJ", "Plainsboro, NJ",
         "Stamford, CT", "Ridgefield, Connecticut", "Norwalk, CT",
+        "TARRYTOWN", "SLEEPY HOLLOW", "Parsippany",  # state-less, as Regeneron / Zoetis send them
     ]
     OUT = [
         "New Haven, CT", "Bloomfield, CT", "Boston, MA", "York, PA", "New York Mills, MN",
         "Rochester, NY", "Skaneateles, NY", "Rensselaer, NY", "Madison, WI", "Bridgewater, MA",
-        "Newark, DE", "Princeton, MA", "Summit", "Remote", "Remote in NY", "Remote - New York, NY",
+        "Newark, DE", "Princeton, MA", "Summit", "Madison", "Princeton", "RENSSELAER", "Remote", "Remote in NY", "Remote - New York, NY",
         "State of New York", "State of New Jersey", "New York State", "Unknown", "",
     ]
 

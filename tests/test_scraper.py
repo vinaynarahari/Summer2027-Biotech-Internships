@@ -5,6 +5,7 @@ from unittest import mock
 
 from scraper import ats
 from scraper import classify as C
+from scraper.nyc_area import in_nyc_area, location_in_nyc_area
 from scraper.scrape import apply_misses, build_listing
 
 
@@ -148,6 +149,36 @@ class ClosureGuard(unittest.TestCase):
         closed = apply_misses(rows, "Co", seen_keys={f"k{i}" for i in range(8)}, now=1, suspicious=flags)
         self.assertEqual(closed, 2)
         self.assertEqual(flags, [])
+
+
+class NycArea(unittest.TestCase):
+    IN = [
+        "New York, NY", "New York, New York", "New York, NY, United States", "New York", "NYC",
+        "New York City", "Brooklyn, NY", "Long Island City, NY", "Tarrytown, NY", "Sleepy Hollow, NY",
+        "Hauppauge, NY", "Rahway, NJ", "Rahway, New Jersey", "Kenilworth, NJ", "Jersey City, NJ",
+        "Summit West, NJ", "Princeton, NJ 08540", "Bridgewater Township, NJ", "Plainsboro, NJ",
+        "Stamford, CT", "Ridgefield, Connecticut", "Norwalk, CT",
+    ]
+    OUT = [
+        "New Haven, CT", "Bloomfield, CT", "Boston, MA", "York, PA", "New York Mills, MN",
+        "Rochester, NY", "Skaneateles, NY", "Rensselaer, NY", "Madison, WI", "Bridgewater, MA",
+        "Newark, DE", "Princeton, MA", "Summit", "Remote", "Remote in NY", "Remote - New York, NY",
+        "State of New York", "State of New Jersey", "New York State", "Unknown", "",
+    ]
+
+    def test_in_area(self):
+        for loc in self.IN:
+            self.assertTrue(location_in_nyc_area(loc), loc)
+
+    def test_out_of_area(self):
+        for loc in self.OUT:
+            self.assertFalse(location_in_nyc_area(loc), loc)
+
+    def test_multi_location_counts_if_any_location_is_in_area(self):
+        self.assertTrue(in_nyc_area(["Cambridge, MA", "Morristown, NJ"]))
+        self.assertTrue(in_nyc_area(["Remote", "Princeton, NJ"]))
+        self.assertFalse(in_nyc_area(["Remote"]))
+        self.assertFalse(in_nyc_area(["Boston, MA", "New Haven, CT"]))
 
 
 if __name__ == "__main__":

@@ -1,5 +1,57 @@
 [
   {
+    "id": "5d5de67f-9260-44cf-bdfb-3dd944a5c5ee",
+    "source": "bot",
+    "ats_key": "ax:careers.abbvie.com:36566",
+    "company_name": "AbbVie",
+    "company_url": "",
+    "title": "2027 Genomic Medicine Intern (PhD)",
+    "category": "Research & Lab Science",
+    "locations": [
+      "North Chicago, IL"
+    ],
+    "country": "United States",
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://careers.abbvie.com/en/job/2027-genomic-medicine-intern-phd-in-north-chicago-il-jid-36566",
+    "active": true,
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "date_posted": 1796321529,
+    "date_updated": 1796321529,
+    "last_seen": 1796321529,
+    "misses": 0
+  },
+  {
+    "id": "f2259a96-c7c2-4dc8-b51e-29a44f213481",
+    "source": "bot",
+    "ats_key": "ax:careers.abbvie.com:36547",
+    "company_name": "AbbVie",
+    "company_url": "",
+    "title": "2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications",
+    "category": "Computational Biology, Data & AI",
+    "locations": [
+      "North Chicago, IL"
+    ],
+    "country": "United States",
+    "terms": [
+      "Summer 2027"
+    ],
+    "url": "https://careers.abbvie.com/en/job/2027-biologics-analytical-r-and-d-intern-data-science-ai-ml-applications-in-north-chicago-il-jid-36547",
+    "active": true,
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "date_posted": 1796321529,
+    "date_updated": 1796321529,
+    "last_seen": 1796321529,
+    "misses": 0
+  },
+  {
     "id": "5c6f4d53-f9f3-4924-b224-7b9b6a621f65",
     "source": "bot",
     "ats_key": "rd:jobs.takeda.com:104061187984",
@@ -21,7 +73,7 @@
     "degrees": [],
     "date_posted": 1796227726,
     "date_updated": 1796227726,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -31,7 +83,7 @@
     "company_name": "AbbVie",
     "company_url": "",
     "title": "2027 AIMS BioARD Intern",
-    "category": "Business, Commercial & Operations",
+    "category": "Research & Lab Science",
     "locations": [
       "North Chicago, IL"
     ],
@@ -46,7 +98,7 @@
     "degrees": [],
     "date_posted": 1796152845,
     "date_updated": 1796152845,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -71,7 +123,7 @@
     "degrees": [],
     "date_posted": 1796152845,
     "date_updated": 1796152845,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -96,7 +148,7 @@
     "degrees": [],
     "date_posted": 1796090912,
     "date_updated": 1796090912,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -121,7 +173,7 @@
     "degrees": [],
     "date_posted": 1796090912,
     "date_updated": 1796090912,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -622,7 +674,7 @@
     "degrees": [],
     "date_posted": 1795690559,
     "date_updated": 1795690559,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1324,7 +1376,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1349,7 +1401,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1374,7 +1426,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1399,7 +1451,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1424,7 +1476,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1449,7 +1501,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1474,7 +1526,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1499,7 +1551,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1524,7 +1576,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1549,7 +1601,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1574,7 +1626,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1599,7 +1651,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1624,7 +1676,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1649,7 +1701,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1674,7 +1726,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1699,7 +1751,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1724,7 +1776,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -1749,7 +1801,7 @@
     "degrees": [],
     "date_posted": 1795495825,
     "date_updated": 1795495825,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -2125,7 +2177,7 @@
     "degrees": [],
     "date_posted": 1795444311,
     "date_updated": 1795464981,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -2607,7 +2659,7 @@
     ],
     "date_posted": 1795211407,
     "date_updated": 1795211407,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -2634,7 +2686,7 @@
     ],
     "date_posted": 1795211407,
     "date_updated": 1795211407,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -2660,7 +2712,7 @@
     "date_posted": 1795179349,
     "date_updated": 1795179349,
     "last_seen": 1796227726,
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "0100e39f-5d84-4664-8a71-5035cdbe23e3",
@@ -2685,7 +2737,7 @@
     "date_posted": 1795179349,
     "date_updated": 1795179349,
     "last_seen": 1796227726,
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "711aee59-c403-4b70-931b-4d4eefcb9c98",
@@ -2710,7 +2762,7 @@
     "date_posted": 1795179349,
     "date_updated": 1795179349,
     "last_seen": 1796227726,
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "4abad2d2-8192-4d6b-98de-72db2673a957",
@@ -2734,7 +2786,7 @@
     "degrees": [],
     "date_posted": 1795179349,
     "date_updated": 1795179349,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4055,7 +4107,7 @@
     ],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4082,7 +4134,7 @@
     ],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4109,7 +4161,7 @@
     ],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4134,7 +4186,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4159,7 +4211,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4184,7 +4236,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4209,7 +4261,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4234,7 +4286,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4259,7 +4311,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4284,7 +4336,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4309,7 +4361,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4334,7 +4386,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4359,7 +4411,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4384,7 +4436,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -4409,7 +4461,7 @@
     "degrees": [],
     "date_posted": 1794876296,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -5839,7 +5891,7 @@
     "degrees": [],
     "date_posted": 1794583409,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -5864,7 +5916,7 @@
     "degrees": [],
     "date_posted": 1794583400,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -5889,7 +5941,7 @@
     "degrees": [],
     "date_posted": 1794583392,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -7751,7 +7803,7 @@
     "degrees": [],
     "date_posted": 1794249076,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -7776,7 +7828,7 @@
     "degrees": [],
     "date_posted": 1794248995,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -8179,7 +8231,7 @@
     "degrees": [],
     "date_posted": 1793992748,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -9167,7 +9219,7 @@
     "degrees": [],
     "date_posted": 1793626624,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -9499,7 +9551,7 @@
     "degrees": [],
     "date_posted": 1793388154,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -9525,7 +9577,7 @@
     "degrees": [],
     "date_posted": 1793364490,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -9551,7 +9603,7 @@
     "degrees": [],
     "date_posted": 1793363762,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -9927,7 +9979,7 @@
     "degrees": [],
     "date_posted": 1793206517,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -9952,7 +10004,7 @@
     "degrees": [],
     "date_posted": 1793206490,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -9977,7 +10029,7 @@
     "degrees": [],
     "date_posted": 1793206456,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -10283,7 +10335,7 @@
     "degrees": [],
     "date_posted": 1793108078,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -10308,7 +10360,7 @@
     "degrees": [],
     "date_posted": 1793107950,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -10687,7 +10739,7 @@
     "degrees": [],
     "date_posted": 1793052186,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -10714,7 +10766,7 @@
     "degrees": [],
     "date_posted": 1793047910,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -10740,7 +10792,7 @@
     "degrees": [],
     "date_posted": 1793047897,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -10765,7 +10817,7 @@
     "degrees": [],
     "date_posted": 1793047856,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -10815,7 +10867,7 @@
     "degrees": [],
     "date_posted": 1793047812,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -10840,7 +10892,7 @@
     "degrees": [],
     "date_posted": 1793047799,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -10865,7 +10917,7 @@
     "degrees": [],
     "date_posted": 1793047672,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -11294,7 +11346,7 @@
     "degrees": [],
     "date_posted": 1792693505,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -12836,14 +12888,14 @@
       "Summer 2027"
     ],
     "url": "https://job-boards.greenhouse.io/profluent/jobs/5441955008",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1790919703,
-    "date_updated": 1794799239,
+    "date_updated": 1796321529,
     "last_seen": 1796152845,
-    "misses": 1,
+    "misses": 2,
     "country": ""
   },
   {
@@ -12861,14 +12913,14 @@
       "Summer 2027"
     ],
     "url": "https://job-boards.greenhouse.io/profluent/jobs/5441954008",
-    "active": true,
+    "active": false,
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
     "date_posted": 1790919349,
-    "date_updated": 1794799239,
+    "date_updated": 1796321529,
     "last_seen": 1796152845,
-    "misses": 1,
+    "misses": 2,
     "country": ""
   },
   {
@@ -13120,7 +13172,7 @@
     "degrees": [],
     "date_posted": 1790772393,
     "date_updated": 1794876296,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -13650,7 +13702,7 @@
     "degrees": [],
     "date_posted": 1790348861,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -18415,7 +18467,7 @@
     "degrees": [],
     "date_posted": 1787953965,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -18594,7 +18646,7 @@
     "degrees": [],
     "date_posted": 1787186738,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -18620,7 +18672,7 @@
     "degrees": [],
     "date_posted": 1786639977,
     "date_updated": 1795652576,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -18645,7 +18697,7 @@
     "degrees": [],
     "date_posted": 1786639939,
     "date_updated": 1795652576,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0
   },
   {
@@ -18669,7 +18721,7 @@
     "degrees": [],
     "date_posted": 1771544915,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -18694,7 +18746,7 @@
     "degrees": [],
     "date_posted": 1771544557,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -18744,7 +18796,7 @@
     "degrees": [],
     "date_posted": 1769609468,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -18769,7 +18821,7 @@
     "degrees": [],
     "date_posted": 1769609282,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -18794,7 +18846,7 @@
     "degrees": [],
     "date_posted": 1768328313,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   },
@@ -18819,7 +18871,7 @@
     "degrees": [],
     "date_posted": 1671069899,
     "date_updated": 1794799239,
-    "last_seen": 1796227726,
+    "last_seen": 1796321529,
     "misses": 0,
     "country": ""
   }

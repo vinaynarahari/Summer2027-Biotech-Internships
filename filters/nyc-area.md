@@ -2,7 +2,7 @@
 
 [← All internships](../README.md) · [All filters](../filters/README.md) · 🔎 [Search & combine filters on the website](https://vinaynarahari.github.io/Summer2027-Biotech-Internships/)
 
-**39** open roles · updated Dec 04, 2026 09:46 UTC
+**39** open roles · updated Dec 04, 2026 19:11 UTC
 
 _The five boroughs, Long Island, Westchester / Rockland, northern & central New Jersey (Newark to Princeton) and southwestern Connecticut. Multi-location roles are included when any location is in the area; remote-only roles are not. The list of places lives in [`scraper/nyc_area.py`](../scraper/nyc_area.py)._
 

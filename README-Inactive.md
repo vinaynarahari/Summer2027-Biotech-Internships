@@ -5,7 +5,7 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 [← Back to Summer 2027 list](./README.md)
 
 <!-- TABLE_START -->
-### 332 most recently closed roles · updated Dec 04, 2026 09:46 UTC
+### 332 most recently closed roles · updated Dec 04, 2026 19:11 UTC
 
 <table>
 <thead>
@@ -25,9 +25,9 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 <tr><td><strong>Bristol Myers Squibb</strong> 🔥</td><td>Oncology Discovery BioSciences Intern</td><td>Cambridge Crossing, MA</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
 <tr><td><strong>Merck</strong> 🔥</td><td>2027 Future Talent Program - Payer &amp; Health Systems Oncology - Intern</td><td>North Wales (Upper Gwynedd), PA</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
 <tr><td><strong>Stryker</strong></td><td>Summer 2027 Internship - Sales Operations Intern - San Jose, CA</td><td>San Jose, CA</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
-<tr><td><strong>Takeda</strong> 🔥</td><td>2027 Summer Internship Program: Applied AI for Formulation Data Science Intern</td><td>Lexington, MA</td><td>Summer 2027</td><td>🔒</td><td>13d</td></tr>
-<tr><td>↳</td><td>2027 Summer Internship Program: Clinical Data Science Statistics Intern</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>13d</td></tr>
-<tr><td>↳</td><td>2027 Summer Internship Program: Statistics Summer Intern in Clinical Data Science</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>13d</td></tr>
+<tr><td><strong>Takeda</strong> 🔥</td><td>2027 Summer Internship Program: Applied AI for Formulation Data Science Intern</td><td>Lexington, MA</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
+<tr><td>↳</td><td>2027 Summer Internship Program: Clinical Data Science Statistics Intern</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
+<tr><td>↳</td><td>2027 Summer Internship Program: Statistics Summer Intern in Clinical Data Science</td><td>Boston, MA</td><td>Summer 2027</td><td>🔒</td><td>14d</td></tr>
 <tr><td><strong>Bristol Myers Squibb</strong> 🔥</td><td>Summer 2027 Intern, Cell Therapy Research (Discovery &amp; Engineering)</td><td>Seattle, WA</td><td>Summer 2027</td><td>🔒</td><td>15d</td></tr>
 <tr><td>↳</td><td>Summer 2027 Intern, Engineered Cell Therapy Discovery</td><td>Seattle, WA</td><td>Summer 2027</td><td>🔒</td><td>15d</td></tr>
 <tr><td>↳</td><td>Summer 2027 Intern, Nucleic Acid &amp; Delivery Research</td><td>Cambridge Crossing, MA</td><td>Summer 2027</td><td>🔒</td><td>15d</td></tr>

@@ -2,16 +2,16 @@
 
 [← All internships](../../README.md) · [All filters](../../filters/README.md) · 🔎 [Search & combine filters on the website](https://vinaynarahari.github.io/Summer2027-Biotech-Internships/)
 
-**18** open roles · updated Dec 03, 2026 18:17 UTC
+**18** open roles · updated Dec 04, 2026 09:46 UTC
 
 <table>
 <thead>
 <tr><th>Company</th><th>Role</th><th>Location</th><th>Term</th><th>Application</th><th>Age</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Lila Sciences</strong> 🔥</td><td>Co-Op, IT/OT Security Analyst</td><td>Cambridge, MA USA</td><td>Co-op / Off-Cycle</td><td><div align="center"><a href="https://job-boards.greenhouse.io/lilasciences/jobs/4477308009"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>23d</td></tr>
-<tr><td>↳</td><td>Co-op, Software, Applied AI Platform Engineer</td><td>San Francisco, CA USA</td><td>Co-op / Off-Cycle</td><td><div align="center"><a href="https://job-boards.greenhouse.io/lilasciences/jobs/4472540009"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>23d</td></tr>
-<tr><td>↳</td><td>Co-op, AI for Protein Design</td><td>San Francisco, CA USA</td><td>Co-op / Off-Cycle</td><td><div align="center"><a href="https://job-boards.greenhouse.io/lilasciences/jobs/4480337009"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>26d</td></tr>
+<tr><td><strong>Lila Sciences</strong> 🔥</td><td>Co-Op, IT/OT Security Analyst</td><td>Cambridge, MA USA</td><td>Co-op / Off-Cycle</td><td><div align="center"><a href="https://job-boards.greenhouse.io/lilasciences/jobs/4477308009"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>24d</td></tr>
+<tr><td>↳</td><td>Co-op, Software, Applied AI Platform Engineer</td><td>San Francisco, CA USA</td><td>Co-op / Off-Cycle</td><td><div align="center"><a href="https://job-boards.greenhouse.io/lilasciences/jobs/4472540009"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>24d</td></tr>
+<tr><td>↳</td><td>Co-op, AI for Protein Design</td><td>San Francisco, CA USA</td><td>Co-op / Off-Cycle</td><td><div align="center"><a href="https://job-boards.greenhouse.io/lilasciences/jobs/4480337009"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>27d</td></tr>
 <tr><td>↳</td><td>Co-op, Agentic and Generative Protein Design</td><td>Alewife, Cambridge, MA<br>San Francisco, CA</td><td>Co-op / Off-Cycle</td><td><div align="center"><a href="https://job-boards.greenhouse.io/lilasciences/jobs/4462613009"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>1mo</td></tr>
 <tr><td>↳</td><td>Co-Op, AI-Driven Equation Discovery</td><td>Alewife, Cambridge, MA<br>San Francisco, CA</td><td>Co-op / Off-Cycle</td><td><div align="center"><a href="https://job-boards.greenhouse.io/lilasciences/jobs/4469152009"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>1mo</td></tr>
 <tr><td>↳</td><td>Co-Op, Bayesian Methods for Complex Decision Making</td><td>Alewife, Cambridge, MA<br>San Francisco, CA</td><td>Co-op / Off-Cycle</td><td><div align="center"><a href="https://job-boards.greenhouse.io/lilasciences/jobs/4469148009"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>1mo</td></tr>

@@ -16,6 +16,7 @@ from email.utils import format_datetime
 
 from .ats import now_utc
 from .classify import CATEGORY_EMOJI, DISPLAY_ORDER, SUMMER_YEAR, is_off_season, states_of
+from .nyc_area import in_nyc_area
 from .store import COMPANIES, ROOT, load_listings
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "OWNER/Biotech-Internships")
@@ -180,10 +181,16 @@ def write_filters(active: list[dict], top: set[str], now: int, stamp: str) -> st
     week = [l for l in active if now - l["date_posted"] < 7 * 86400]
     unrestricted = [l for l in active if l.get("sponsorship", "Other") in NO_RESTRICTION]
     tops = [l for l in active if l["company_name"] in top]
+    nyc = [l for l in active if in_nyc_area(l["locations"])]
     page(fdir / "new-this-week.md", "🆕 Posted in the last 7 days", week)
     page(fdir / "top-companies.md", "🔥 Top companies", tops)
     page(fdir / "no-visa-restrictions.md", "🌐 No 🛂 / 🇺🇸 restriction stated", unrestricted,
          "_Roles whose posting doesn't say \"no sponsorship\" or \"U.S. citizens only\". Always double-check the posting._")
+    page(fdir / "nyc-area.md", "🗽 New York City area", nyc,
+         "_The five boroughs, Long Island, Westchester / Rockland, northern & central New Jersey "
+         "(Newark to Princeton) and southwestern Connecticut. Multi-location roles are included when any "
+         "location is in the area; remote-only roles are not. The list of places lives in "
+         "[`scraper/nyc_area.py`](" + "../scraper/nyc_area.py)._")
 
     by_state: dict[str, list] = {}
     for l in active:
@@ -212,6 +219,7 @@ def write_filters(active: list[dict], top: set[str], now: int, stamp: str) -> st
     quick = " · ".join([
         link("🆕 New this week", "filters/new-this-week.md", len(week)),
         link("🔥 Top companies", "filters/top-companies.md", len(tops)),
+        link("🗽 NYC area", "filters/nyc-area.md", len(nyc)),
         link("🌐 No visa restriction stated", "filters/no-visa-restrictions.md", len(unrestricted)),
         link("🌍 Co-op / off-season", "README-Off-Season.md", sum(1 for l in active if is_off_season(l["terms"]))),
     ])
@@ -231,8 +239,13 @@ def write_filters(active: list[dict], top: set[str], now: int, stamp: str) -> st
     (fdir / "README.md").write_text(idx)
 
     top_states = " · ".join(link(st, f"filters/state/{slugify(st)}.md", len(r)) for st, r in states[:12])
+    nyc_badge = (
+        f"[![NYC area: {len(nyc)} roles](https://img.shields.io/badge/NYC_area-{len(nyc)}_roles-1d4ed8"
+        "?style=for-the-badge)](filters/nyc-area.md)"
+    )
     return (
         "### 🔎 Filter\n\n"
+        f"{nyc_badge}\n\n"
         f"**Quick:** {quick}\n\n"
         f"**State:** {top_states} · [all states & companies →](filters/README.md)\n\n"
         f"**Want to combine filters (state + category + keyword)?** Use the [website]({SITE_URL}).\n\n"

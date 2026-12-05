@@ -2,14 +2,14 @@
 
 [← All internships](../../README.md) · [All filters](../../filters/README.md) · 🔎 [Search & combine filters on the website](https://vinaynarahari.github.io/Summer2027-Biotech-Internships/)
 
-**20** open roles · updated Dec 05, 2026 13:27 UTC
+**20** open roles · updated Dec 05, 2026 21:59 UTC
 
 <table>
 <thead>
 <tr><th>Company</th><th>Role</th><th>Location</th><th>Term</th><th>Application</th><th>Age</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Takeda</strong> 🔥</td><td>2027 Summer Internship Program: Quantitative DMPK &amp; Machine Learning Intern</td><td>Boston, MA</td><td>Summer 2027</td><td><div align="center"><a href="https://jobs.takeda.com/job/boston/2027-summer-internship-program-quantitative-dmpk-and-machine-learning-intern/1113/104061187984"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>2d</td></tr>
+<tr><td><strong>Takeda</strong> 🔥</td><td>2027 Summer Internship Program: Quantitative DMPK &amp; Machine Learning Intern</td><td>Boston, MA</td><td>Summer 2027</td><td><div align="center"><a href="https://jobs.takeda.com/job/boston/2027-summer-internship-program-quantitative-dmpk-and-machine-learning-intern/1113/104061187984"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>3d</td></tr>
 <tr><td>↳</td><td>2027 Summer Internship Program: Statistical Machine Learning and Precision Medicine Intern</td><td>Boston, MA</td><td>Summer 2027</td><td><div align="center"><a href="https://jobs.takeda.com/job/boston/2027-summer-internship-program-statistical-machine-learning-and-precision-medicine-intern/1113/103808544336"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>9d</td></tr>
 <tr><td>↳</td><td>2027 Summer Internship Program: Agentic AI for Drug Discovery Intern</td><td>Boston, MA</td><td>Summer 2027</td><td><div align="center"><a href="https://jobs.takeda.com/job/boston/2027-summer-internship-program-agentic-ai-for-drug-discovery-intern/1113/103702614000"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>11d</td></tr>
 <tr><td>↳</td><td>2027 Summer Internship Program: AI/ML Digital Pathology Imaging Intern</td><td>Boston, MA</td><td>Summer 2027</td><td><div align="center"><a href="https://jobs.takeda.com/job/boston/2027-summer-internship-program-ai-ml-digital-pathology-imaging-intern/1113/103712649376"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>11d</td></tr>

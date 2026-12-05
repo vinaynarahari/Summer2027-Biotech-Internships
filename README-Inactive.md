@@ -5,7 +5,7 @@ Roles that have closed or disappeared from the company's job board. Kept here fo
 [← Back to Summer 2027 list](./README.md)
 
 <!-- TABLE_START -->
-### 333 most recently closed roles · updated Dec 05, 2026 13:27 UTC
+### 333 most recently closed roles · updated Dec 05, 2026 21:59 UTC
 
 <table>
 <thead>

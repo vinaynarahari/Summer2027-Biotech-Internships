@@ -2,7 +2,7 @@
 
 [← All internships](../../README.md) · [All filters](../../filters/README.md) · 🔎 [Search & combine filters on the website](https://vinaynarahari.github.io/Summer2027-Biotech-Internships/)
 
-**1** open role · updated Dec 04, 2026 19:11 UTC
+**1** open role · updated Dec 05, 2026 02:33 UTC
 
 <table>
 <thead>

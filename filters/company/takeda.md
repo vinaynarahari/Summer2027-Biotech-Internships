@@ -2,7 +2,7 @@
 
 [← All internships](../../README.md) · [All filters](../../filters/README.md) · 🔎 [Search & combine filters on the website](https://vinaynarahari.github.io/Summer2027-Biotech-Internships/)
 
-**21** open roles · updated Dec 04, 2026 19:11 UTC
+**20** open roles · updated Dec 05, 2026 02:33 UTC
 
 <table>
 <thead>
@@ -29,6 +29,5 @@
 <tr><td>↳</td><td>2027 Summer Internship Program: Statistics Summer Intern in Clinical Data Science</td><td>Boston, MA</td><td>Summer 2027</td><td><div align="center"><a href="https://jobs.takeda.com/job/boston/2027-summer-internship-program-statistics-summer-intern-in-clinical-data-science/1113/103712653024"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>10d</td></tr>
 <tr><td>↳</td><td>2027 Summer Internship Program: US Medical Affairs Oncology Strategy: Medical Capabilities &amp; Innovation Intern</td><td>Boston, MA</td><td>Summer 2027</td><td><div align="center"><a href="https://jobs.takeda.com/job/boston/2027-summer-internship-program-us-medical-affairs-oncology-strategy-medical-capabilities-and-innova/1113/103712644048"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>10d</td></tr>
 <tr><td>↳</td><td>2027 Summer Internship Program: US Medical Affairs Oncology Strategy: Medical Expert Engagement Strategy &amp; Planning Intern</td><td>Boston, MA</td><td>Summer 2027</td><td><div align="center"><a href="https://jobs.takeda.com/job/boston/2027-summer-internship-program-us-medical-affairs-oncology-strategy-medical-expert-engagement-strat/1113/103712644016"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>10d</td></tr>
-<tr><td>↳</td><td>2027 Summer Internship Program: Global Clinical Development Operations-Study Management Intern</td><td>Cambridge, MA</td><td>Summer 2027</td><td><div align="center"><a href="https://jobs.takeda.com/job/cambridge/2027-summer-internship-program-global-clinical-development-operations-study-management-intern/1113/103549272128"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>14d</td></tr>
 </tbody>
 </table>

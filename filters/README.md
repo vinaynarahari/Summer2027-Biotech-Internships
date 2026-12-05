@@ -2,7 +2,7 @@
 
 [← All internships](../README.md) · 🔎 [Search & combine filters on the website](https://vinaynarahari.github.io/Summer2027-Biotech-Internships/)
 
-Every page below is regenerated with the list (updated Dec 05, 2026 02:33 UTC).
+Every page below is regenerated with the list (updated Dec 05, 2026 13:27 UTC).
 
 ## Quick filters
 

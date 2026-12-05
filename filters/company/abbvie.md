@@ -2,14 +2,14 @@
 
 [← All internships](../../README.md) · [All filters](../../filters/README.md) · 🔎 [Search & combine filters on the website](https://vinaynarahari.github.io/Summer2027-Biotech-Internships/)
 
-**25** open roles · updated Dec 05, 2026 02:33 UTC
+**25** open roles · updated Dec 05, 2026 13:27 UTC
 
 <table>
 <thead>
 <tr><th>Company</th><th>Role</th><th>Location</th><th>Term</th><th>Application</th><th>Age</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>AbbVie</strong> 🔥</td><td>2027 Agentic AI Intern (PhD) 🎓</td><td>Cambridge, MA</td><td>Summer 2027</td><td><div align="center"><a href="https://careers.abbvie.com/en/job/2027-agentic-ai-intern-phd-in-cambridge-ma-jid-36616"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>0d</td></tr>
+<tr><td><strong>AbbVie</strong> 🔥</td><td>2027 Agentic AI Intern (PhD) 🎓</td><td>Cambridge, MA</td><td>Summer 2027</td><td><div align="center"><a href="https://careers.abbvie.com/en/job/2027-agentic-ai-intern-phd-in-cambridge-ma-jid-36616"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>1d</td></tr>
 <tr><td>↳</td><td>2027 mRNA Process Development Intern</td><td>North Chicago, IL</td><td>Summer 2027</td><td><div align="center"><a href="https://careers.abbvie.com/en/job/2027-mrna-process-development-intern-in-north-chicago-il-jid-36670"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>0d</td></tr>
 <tr><td>↳</td><td>2027 Biologics Analytical R&amp;D Intern - Data Science (AI/ML) Applications</td><td>North Chicago, IL</td><td>Summer 2027</td><td><div align="center"><a href="https://careers.abbvie.com/en/job/2027-biologics-analytical-r-and-d-intern-data-science-ai-ml-applications-in-north-chicago-il-jid-36547"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>1d</td></tr>
 <tr><td>↳</td><td>2027 Genomic Medicine Intern (PhD) 🎓</td><td>North Chicago, IL</td><td>Summer 2027</td><td><div align="center"><a href="https://careers.abbvie.com/en/job/2027-genomic-medicine-intern-phd-in-north-chicago-il-jid-36566"><img src="https://img.shields.io/badge/Apply-0f766e?style=for-the-badge" width="84" alt="Apply"></a></div></td><td>1d</td></tr>
